@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reaction and Reagent Handbook: Class XII Unit 7 Alcohols, Phenols and Ethers</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b72;--line:#dcd8cf;--accent:#8a2b6b;--card:#ffffff;--hl:#fff3b0;}
+@media (prefers-color-scheme: dark){
+ :root:not([data-theme="light"]){--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);padding:12px 16px;z-index:5}
+h1{font-size:1.25rem;margin:0 0 8px}
+h2{font-size:1.15rem;color:var(--accent);margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+h3{font-size:1rem;margin:20px 0 6px}
+nav a{margin-right:12px;font-size:.9rem;color:var(--accent);text-decoration:none}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);min-width:0}
+input{flex:1 1 220px}
+main{max-width:1100px;margin:0 auto;padding:16px}
+.note{background:var(--card);border-left:4px solid var(--accent);padding:10px 14px;border-radius:6px;margin:12px 0;font-size:.92rem}
+.flag{background:var(--hl);padding:1px 5px;border-radius:4px;font-size:.8rem}
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:.9rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:600}
+.wrap{overflow-x:auto}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem;white-space:pre-wrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.hidden{display:none}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:10px;padding:0 6px;margin-left:4px;color:var(--muted)}
+footer{color:var(--muted);font-size:.8rem;padding:24px 16px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>Organic Reaction and Reagent Handbook: Class XII, Unit 7 Alcohols, Phenols and Ethers</h1>
+  <nav><a href="../index.html">&larr; Home</a><a href="#reagents">Reagents</a><a href="#reactions">Reaction table</a><a href="#named">Named reactions</a><a href="#compare">Comparisons</a><a href="#exceptions">Exceptions</a><a href="#flags">Flags</a></nav>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search reagent, reaction, name or page (e.g. Lucas, Kolbe, PCC, p.215)">
+    <select id="type">
+      <option value="">All reaction types</option>
+      <option>Preparation</option><option>Reduction</option><option>Oxidation</option><option>Dehydration</option><option>Substitution</option><option>Electrophilic substitution</option><option>Acidity / salt formation</option><option>Esterification</option><option>Ether cleavage</option><option>Named reaction</option><option>Industrial</option>
+    </select>
+  </div>
+</header>
+<main>
+
+<div class="note">
+<strong>Source and scope.</strong> NCERT Chemistry Part II, Class XII, Unit 7 (pp. 193–224, printed page numbers). Answers to intext questions and some exercises are in the uploaded answer key (lech2an, p.303–305). Figure-only reactions were checked against rendered page images (pp. 211, 212, 213, 218, 220). Items tagged <span class="flag">Additional JEE</span> are not stated in NCERT. Items tagged <span class="flag">Flag</span> need checking against the printed book.
+</div>
+
+<h2 id="reagents">1. Reagent database</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reagent</th><th>Reaction type</th><th>Use cases (where used)</th><th>Transformation and products</th><th>Conditions</th><th>Special observations</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Preparation"><td>H₂O with dilute acid (H⁺ / H₃O⁺)</td><td>Acid-catalysed hydration (electrophilic addition)</td><td>Making alcohols from alkenes (e.g., industrial ethanol from ethene)</td><td>CH₂=CH₂ → CH₃CH₂OH; unsymmetrical alkenes follow Markovnikov's rule</td><td>Acid catalyst; three-step mechanism (protonation, nucleophilic attack by water, deprotonation)</td><td>Ethanol is made commercially by hydration of ethene (p.214)</td><td>199–200</td></tr>
+<tr data-type="Preparation"><td>B₂H₆ (diborane), then H₂O₂ / aq. NaOH</td><td>Hydroboration–oxidation</td><td>Making alcohols from alkenes where the –OH must go to the less substituted carbon, opposite to Markovnikov</td><td>Alkene → trialkylborane → alcohol; boron attaches to the sp² carbon with more H atoms</td><td>Step 1: diborane; Step 2: H₂O₂ with aq. NaOH</td><td>Alcohol obtained in excellent yield; reaction is anti-Markovnikov in outcome</td><td>200</td></tr>
+<tr data-type="Preparation"><td>H₂ with finely divided Pt, Pd or Ni (catalytic hydrogenation)</td><td>Reduction of carbonyl compounds</td><td>Converting aldehydes to 1° alcohols and ketones to 2° alcohols; also used commercially to reduce esters from acids (Section 7.4)</td><td>RCHO → RCH₂OH; R₂CO → R₂CHOH</td><td>Metal catalyst; hydrogen gas</td><td>Catalytic reduction of butanal is Example 7.2 (a)</td><td>200</td></tr>
+<tr data-type="Preparation"><td>NaBH₄ (sodium borohydride)</td><td>Reduction (hydride transfer)</td><td>Reducing aldehydes and ketones to alcohols</td><td>Aldehyde → 1° alcohol; ketone → 2° alcohol</td><td>Used as stated; NCERT does not give solvent or temperature</td><td>Named as an alternative to catalytic hydrogenation (p.200)</td><td>200</td></tr>
+<tr data-type="Reduction"><td>LiAlH₄ (lithium aluminium hydride), then H₂O</td><td>Reduction of carboxylic acids and esters</td><td>Reducing carboxylic acids to primary alcohols in excellent yield; used for special chemicals because it is expensive</td><td>RCOOH → RCH₂OH (via LiAlH₄ then H₂O)</td><td>Strong reducing agent; hydrolysis with water after reduction</td><td>Commercially, acids are reduced by esterification followed by catalytic hydrogenation (p.200)</td><td>200</td></tr>
+<tr data-type="Preparation"><td>RMgX (Grignard reagent), then H₃O⁺ / H₂O</td><td>Nucleophilic addition to carbonyl; hydrolysis</td><td>Making 1°, 2°, 3° alcohols; methanal gives 1°, other aldehydes give 2°, ketones give 3°</td><td>HCHO → 1° alcohol; RCHO → 2° alcohol; R₂CO → 3° alcohol (Example 7.2 (c): propanone + CH₃MgBr gives 2-methylpropan-2-ol)</td><td>Dry ether; then hydrolysis</td><td>Grignard reagent needs dry conditions (Unit 6)</td><td>201–202</td></tr>
+<tr data-type="Preparation"><td>NaOH (fused, 623 K, ~320 atm); then acidification</td><td>Nucleophilic substitution on haloarene (industrial phenol route)</td><td>Phenol from chlorobenzene</td><td>C₆H₅Cl → C₆H₅ONa → C₆H₅OH</td><td>623 K, ~320 atm (see Flags for pressure difference with Unit 6)</td><td>Phenol obtained by acidifying sodium phenoxide (p.202)</td><td>202</td></tr>
+<tr data-type="Preparation"><td>Oleum (H₂SO₄ + SO₃); then molten NaOH; then acid</td><td>Sulphonation, then alkali fusion</td><td>Phenol from benzene</td><td>C₆H₆ → C₆H₅SO₃H → C₆H₅ONa → C₆H₅OH</td><td>Sulphonation with oleum; molten sodium hydroxide</td><td>Sodium salt is acidified to give phenol (p.202)</td><td>202</td></tr>
+<tr data-type="Preparation"><td>NaNO₂ + HCl (273–278 K), then warm H₂O or dilute acid</td><td>Diazotisation, then hydrolysis</td><td>Phenol from aromatic primary amines</td><td>C₆H₅NH₂ → C₆H₅N₂⁺Cl⁻ → C₆H₅OH + N₂ + HCl</td><td>Cold for diazotisation; warming with water for hydrolysis</td><td>Covered also in Unit 9 (diazonium salts)</td><td>202</td></tr>
+<tr data-type="Industrial"><td>Cumene (isopropylbenzene), O₂ (air), then dilute acid</td><td>Oxidation, then acid-catalysed cleavage</td><td>Commercial manufacture of phenol; acetone is the by-product</td><td>C₆H₅CH(CH₃)₂ → cumene hydroperoxide → C₆H₅OH + CH₃COCH₃</td><td>Air oxidation; dilute acid</td><td>Most of the world's phenol is made this way (p.202 figure note)</td><td>202</td></tr>
+<tr data-type="Acidity / salt formation"><td>Na, K or Al (active metals)</td><td>Acid–metal reaction</td><td>Testing acidity of alcohols and phenols; preparing alkoxides and phenoxides</td><td>ROH → RO⁻Na⁺ + ½H₂; C₆H₅OH → C₆H₅O⁻Na⁺ + ½H₂</td><td>Simple contact</td><td>Shows alcohols and phenols are Brønsted acids (p.205)</td><td>205</td></tr>
+<tr data-type="Acidity / salt formation"><td>NaOH (aqueous)</td><td>Acid–base (salt formation)</td><td>Distinguishing phenol from alcohols; making sodium phenoxide</td><td>C₆H₅OH + NaOH → C₆H₅ONa + H₂O. Alcohols do not react</td><td>Aqueous</td><td>Phenol is far more acidic than ethanol (pKa 10.0 vs 15.9, Table 7.3)</td><td>205–207</td></tr>
+<tr data-type="Esterification"><td>Carboxylic acid with conc. H₂SO₄ (catalyst)</td><td>Esterification</td><td>Making esters from alcohols or phenols (reversible; water removed as formed)</td><td>ROH + R′COOH → R′COOR + H₂O</td><td>Small amount of conc. H₂SO₄</td><td>Reversible reaction (p.208)</td><td>208</td></tr>
+<tr data-type="Esterification"><td>Acid chloride (R′COCl) or anhydride, with pyridine (base)</td><td>Acetylation / esterification</td><td>Acetylation of alcohols and phenols; acetylation of salicylic acid gives aspirin</td><td>ROH/ArOH + R′COCl → ROCOR′ + HCl</td><td>Pyridine neutralises HCl and shifts equilibrium to the right</td><td>Introducing CH₃CO is acetylation (p.208)</td><td>208</td></tr>
+<tr data-type="Substitution"><td>Conc. HCl with anhydrous ZnCl₂ (Lucas reagent)</td><td>Substitution of –OH by Cl (SN1 for 3°, SN2 for 1°)</td><td>Distinguishing 1°, 2°, 3° alcohols by turbidity (Lucas test)</td><td>ROH → RCl + H₂O; turbidity shows halide is formed</td><td>Room temperature for 3°; 1° needs heating</td><td>3° alcohols turn turbid immediately; 1° alcohols do not turn turbid at room temperature (p.208)</td><td>208</td></tr>
+<tr data-type="Substitution"><td>HBr (or HX)</td><td>Nucleophilic substitution</td><td>Converting alcohols to alkyl halides (Unit 6)</td><td>ROH + HX → RX + H₂O</td><td>Hydrogen halide</td><td>Same products as in Unit 6 (intext 7.6 asks for butan-1-ol and 2-methylbutan-2-ol)</td><td>208</td></tr>
+<tr data-type="Substitution"><td>PBr₃ (phosphorus tribromide)</td><td>Substitution of –OH by Br</td><td>Converting alcohols to alkyl bromides</td><td>ROH → RBr</td><td>As stated in NCERT</td><td>Refer Unit 6</td><td>208</td></tr>
+<tr data-type="Substitution"><td>SOCl₂ (thionyl chloride)</td><td>Substitution of –OH by Cl</td><td>Converting alcohols to alkyl chlorides (intext 7.6 (c))</td><td>ROH → RCl + SO₂↑ + HCl↑</td><td>As stated</td><td>Gaseous by-products make the product pure (Unit 6)</td><td>208</td></tr>
+<tr data-type="Dehydration"><td>Conc. H₂SO₄ or H₃PO₄; anhydrous ZnCl₂ or alumina</td><td>Acid-catalysed dehydration (E1)</td><td>Making alkenes from alcohols</td><td>Ethanol → ethene + H₂O (conc. H₂SO₄, 443 K). Tertiary &gt; secondary &gt; primary ease</td><td>443 K for ethanol; milder conditions for 2° and 3°</td><td>Rate-determining step is carbocation formation (p.209)</td><td>208–209</td></tr>
+<tr data-type="Oxidation"><td>Acidified KMnO₄ (strong oxidising agent)</td><td>Oxidation to carboxylic acid</td><td>Converting primary alcohols directly to carboxylic acids</td><td>RCH₂OH → RCOOH</td><td>Acidified; strong conditions</td><td>Under strong conditions tertiary alcohols give carboxylic acids with fewer carbons (C–C cleavage) (p.210)</td><td>209–210</td></tr>
+<tr data-type="Oxidation"><td>CrO₃ in anhydrous medium</td><td>Oxidation to aldehyde (1°) or ketone (2°)</td><td>Isolating aldehydes from primary alcohols; making ketones from secondary alcohols</td><td>RCH₂OH → RCHO; R₂CHOH → R₂CO</td><td>Anhydrous medium (to stop oxidation at aldehyde)</td><td>Tertiary alcohols do not oxidise (p.210)</td><td>210</td></tr>
+<tr data-type="Oxidation"><td>Pyridinium chlorochromate (PCC)</td><td>Oxidation to aldehyde</td><td>Good-yield oxidation of primary alcohols to aldehydes</td><td>CH₃CH=CHCH₂OH → CH₃CH=CHCHO</td><td>As stated in NCERT</td><td>A complex of CrO₃ with pyridine and HCl (p.210)</td><td>210</td></tr>
+<tr data-type="Oxidation"><td>Cu at 573 K (vapour phase)</td><td>Catalytic dehydrogenation</td><td>Making aldehydes or ketones from primary or secondary alcohols</td><td>1° → aldehyde; 2° → ketone; tertiary alcohols dehydrate to alkene instead</td><td>Vapours passed over heated copper, 573 K</td><td>Contrast tertiary alcohols (dehydration) (p.210)</td><td>210</td></tr>
+<tr data-type="Electrophilic substitution"><td>Dilute HNO₃ (low temperature, 298 K)</td><td>Electrophilic nitration of phenol</td><td>Making o- and p-nitrophenols; these are separated by steam distillation</td><td>C₆H₅OH → o-nitrophenol + p-nitrophenol</td><td>Dilute HNO₃ at 298 K</td><td>o-Nitrophenol is steam volatile (intramolecular H-bond); p-isomer is not (intermolecular H-bond) (p.211)</td><td>211</td></tr>
+<tr data-type="Electrophilic substitution"><td>Conc. HNO₃ (or H₂SO₄ then HNO₃)</td><td>Nitration to picric acid</td><td>Making 2,4,6-trinitrophenol (picric acid, strong acid)</td><td>C₆H₅OH → 2,4,6-(O₂N)₃C₆H₂OH</td><td>Concentrated; yield is poor directly, so phenol is first sulphonated (H₂SO₄)</td><td>Picric acid is strongly acidic due to three –NO₂ groups (p.211)</td><td>211</td></tr>
+<tr data-type="Electrophilic substitution"><td>Br₂ in CS₂ or CHCl₃, low temperature (273 K)</td><td>Electrophilic bromination (no Lewis acid needed)</td><td>Making monobromophenols (o- and p-)</td><td>C₆H₅OH → o-bromophenol (minor) + p-bromophenol (major)</td><td>Low-polarity solvent; low temperature</td><td>–OH activates the ring so strongly that Lewis acid is not required (p.212)</td><td>212</td></tr>
+<tr data-type="Electrophilic substitution"><td>Bromine water (Br₂ / H₂O)</td><td>Electrophilic bromination (poly)</td><td>Qualitative test for phenol (white precipitate)</td><td>C₆H₅OH + 3Br₂ → 2,4,6-tribromophenol (white ppt) + 3HBr</td><td>Aqueous, room temperature</td><td>Phenol decolourises bromine water with white precipitate (p.212)</td><td>212</td></tr>
+<tr data-type="Named reaction"><td>CO₂ with NaOH (sodium phenoxide), then H⁺</td><td>Kolbe's reaction (electrophilic substitution by CO₂)</td><td>Making salicylic acid (2-hydroxybenzoic acid)</td><td>C₆H₅ONa + CO₂ → 2-hydroxybenzoate → salicylic acid</td><td>Sodium phenoxide; CO₂ as weak electrophile; acidify</td><td>Phenoxide is more reactive than phenol; ortho product is main (p.212)</td><td>212</td></tr>
+<tr data-type="Named reaction"><td>CHCl₃ with aqueous NaOH (heat)</td><td>Reimer–Tiemann reaction</td><td>Introducing –CHO at ortho position of phenol; making salicylaldehyde</td><td>C₆H₅OH → intermediate dichloromethyl phenol → salicylaldehyde (after H⁺)</td><td>Aqueous NaOH; hydrolysis of benzal chloride intermediate</td><td>Introduces CHO at ortho position (p.213, intext 7.9)</td><td>213</td></tr>
+<tr data-type="Reduction"><td>Zn dust, heat</td><td>Reduction of phenol to arene</td><td>Removing –OH from a phenol to get benzene</td><td>C₆H₅OH → C₆H₆ + ZnO</td><td>Heating</td><td>Reaction shown by phenols only (with zinc) among the –OH cleavage reactions (p.208)</td><td>212</td></tr>
+<tr data-type="Oxidation"><td>Chromic acid (Na₂Cr₂O₇ / H₂SO₄); air with light (slow)</td><td>Oxidation of phenol to quinone</td><td>Making benzoquinone (a conjugated diketone)</td><td>C₆H₅OH → 1,4-benzoquinone</td><td>Chromic acid</td><td>In air, phenols slowly oxidise to dark coloured mixtures containing quinones (p.212)</td><td>212</td></tr>
+<tr data-type="Electrophilic substitution"><td>CH₃Cl or CH₃COCl with anhyd. AlCl₃ (Lewis acid)</td><td>Friedel–Crafts alkylation and acylation of anisole</td><td>Introducing alkyl or acyl groups at ortho/para positions of anisole</td><td>Anisole → 4-methylanisole (major) + 2-methylanisole (minor); acylation gives 4-methoxyacetophenone (major)</td><td>Anhydrous AlCl₃; solvent CS₂ in one example</td><td>Alkoxy group activates the ring (p.220 figure)</td><td>220</td></tr>
+<tr data-type="Electrophilic substitution"><td>Br₂ in ethanoic (acetic) acid</td><td>Bromination of anisole without Fe catalyst</td><td>Para-selective bromination of aryl alkyl ethers</td><td>Anisole → 4-bromoanisole (para isomer in 90% yield)</td><td>Ethanoic acid; no iron(III) bromide needed</td><td>Methoxy group activates ring enough to omit the catalyst (p.219)</td><td>219</td></tr>
+<tr data-type="Electrophilic substitution"><td>Conc. H₂SO₄ + conc. HNO₃</td><td>Nitration of anisole</td><td>Making ortho and para nitroanisoles</td><td>Anisole → 2-nitroanisole (minor) + 4-nitroanisole (major)</td><td>Mixed acid</td><td>Figure p.220 (verify exact labels against printed page)</td><td>220</td></tr>
+<tr data-type="Preparation"><td>R–X (primary alkyl halide) with R′O⁻Na⁺ (sodium alkoxide or phenoxide)</td><td>Williamson ether synthesis (SN2)</td><td>Preparing symmetrical and unsymmetrical ethers; phenol ethers use phenoxide as nucleophile</td><td>R–X + R′ONa → R–O–R′ + NaX</td><td>Primary alkyl halide is best; avoid tertiary halides</td><td>Tertiary alkyl halide gives only alkene (2-methylpropene from (CH₃)₃C–Br with CH₃ONa) (p.216)</td><td>215–216</td></tr>
+<tr data-type="Dehydration"><td>Ethanol with conc. H₂SO₄, 413 K</td><td>Intermolecular dehydration (SN2 on protonated alcohol)</td><td>Preparing ethers with primary alkyl groups only</td><td>2 C₂H₅OH → C₂H₅OC₂H₅ + H₂O</td><td>413 K (ethene forms at 443 K)</td><td>Fails for 2° and 3° alcohols because elimination competes (p.215)</td><td>215</td></tr>
+<tr data-type="Ether cleavage"><td>Conc. HI or HBr (excess), heat</td><td>Acid-catalysed ether cleavage (SN2 or SN1)</td><td>Breaking C–O bonds of ethers to give alkyl halide and alcohol or phenol</td><td>R–O–R′ + HI → RI + R′OH; aryl alkyl ether gives phenol + alkyl iodide</td><td>Concentrated acid at high temperature; HI &gt; HBr &gt; HCl</td><td>Tertiary alkyl groups give tertiary halide (SN1). Aryl alkyl ethers cleave at alkyl–O bond (p.217–218)</td><td>217–218</td></tr>
+<tr data-type="Industrial"><td>CO + H₂ with ZnO–Cr₂O₃ catalyst, high pressure and temperature</td><td>Industrial hydrogenation of CO</td><td>Commercial production of methanol</td><td>CO + 2H₂ → CH₃OH</td><td>High pressure and temperature; ZnO–Cr₂O₃ catalyst</td><td>Methanol is used for making formaldehyde and as solvent (p.214)</td><td>214</td></tr>
+<tr data-type="Industrial"><td>Invertase and zymase (enzymes in yeast); sugars</td><td>Fermentation</td><td>Commercial ethanol from molasses, sugarcane or grapes</td><td>Sugar → glucose + fructose → C₂H₅OH + CO₂</td><td>Anaerobic; fermentation stops once alcohol exceeds ~14%</td><td>Air oxidises ethanol to ethanoic acid (spoils taste). Denaturation with CuSO₄ and pyridine (p.214)</td><td>214</td></tr>
+</tbody></table></div>
+
+<h2 id="reactions">2. Chapterwise reaction table</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reactant</th><th>Reagent / conditions</th><th>Product</th><th>Reaction type</th><th>Reaction name</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Preparation"><td>CH₃CH=CH₂ (propene)</td><td>H₂O, dilute H₂SO₄</td><td>Propan-2-ol (Markovnikov)</td><td>Electrophilic addition</td><td>Acid-catalysed hydration</td><td>199–200</td></tr>
+<tr data-type="Preparation"><td>Alkene</td><td>(i) B₂H₆; (ii) H₂O₂ / OH⁻</td><td>Alcohol (boron at less substituted carbon)</td><td>Hydroboration–oxidation</td><td>Hydroboration–oxidation</td><td>200</td></tr>
+<tr data-type="Preparation"><td>Butanal (CH₃CH₂CH₂CHO)</td><td>H₂ / Ni (catalytic)</td><td>Butan-1-ol</td><td>Reduction</td><td>Catalytic reduction</td><td>200</td></tr>
+<tr data-type="Preparation"><td>Methanal (HCHO)</td><td>(i) RMgX; (ii) H₂O</td><td>1° alcohol</td><td>Nucleophilic addition</td><td>Grignard synthesis of alcohols</td><td>201</td></tr>
+<tr data-type="Preparation"><td>CH₃COCH₃ (propanone)</td><td>(i) CH₃MgBr; (ii) H₂O</td><td>2-Methylpropan-2-ol (3°)</td><td>Nucleophilic addition</td><td>Grignard synthesis (Example 7.2 c)</td><td>201–202</td></tr>
+<tr data-type="Preparation"><td>C₆H₅Cl</td><td>NaOH, 623 K, high pressure; then H⁺</td><td>C₆H₅OH</td><td>Nucleophilic substitution</td><td>Phenol from haloarene</td><td>202</td></tr>
+<tr data-type="Preparation"><td>C₆H₅NH₂</td><td>NaNO₂ / HCl (273–278 K); warm H₂O</td><td>C₆H₅OH</td><td>Diazotisation and hydrolysis</td><td>Phenol from diazonium salt</td><td>202</td></tr>
+<tr data-type="Acidity / salt formation"><td>C₆H₅OH</td><td>NaOH (aq)</td><td>C₆H₅ONa + H₂O</td><td>Acid–base</td><td>Phenol acidity</td><td>205</td></tr>
+<tr data-type="Esterification"><td>C₆H₅OH / ROH</td><td>R′COCl + pyridine</td><td>Ester (ArOCOR′) + HCl</td><td>Acylation</td><td>Acetylation / esterification</td><td>208</td></tr>
+<tr data-type="Substitution"><td>ROH (1°, 2°, 3°)</td><td>Conc. HCl + ZnCl₂ (Lucas)</td><td>RCl (3° turbid at once; 1° not at room temperature)</td><td>Substitution (SN1/SN2)</td><td>Lucas test</td><td>208</td></tr>
+<tr data-type="Dehydration"><td>CH₃CH₂OH</td><td>Conc. H₂SO₄, 443 K</td><td>CH₂=CH₂ + H₂O</td><td>Dehydration (E1)</td><td>Acid dehydration of alcohols</td><td>208–209</td></tr>
+<tr data-type="Oxidation"><td>RCH₂OH</td><td>Acidified KMnO₄</td><td>RCOOH</td><td>Oxidation</td><td>Oxidation to carboxylic acid</td><td>209–210</td></tr>
+<tr data-type="Oxidation"><td>RCH₂OH</td><td>CrO₃ (anhydrous) or PCC</td><td>RCHO</td><td>Oxidation</td><td>Oxidation to aldehyde</td><td>210</td></tr>
+<tr data-type="Oxidation"><td>R₂CHOH</td><td>CrO₃</td><td>R₂C=O</td><td>Oxidation</td><td>Oxidation of 2° alcohols</td><td>210</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅OH</td><td>Dilute HNO₃, 298 K</td><td>o- + p-nitrophenol</td><td>Electrophilic substitution</td><td>Nitration of phenol</td><td>211</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅OH</td><td>Br₂ in CS₂, 273 K</td><td>o- and p-bromophenol</td><td>Electrophilic substitution</td><td>Bromination (low polarity solvent)</td><td>212</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅OH</td><td>Br₂ water</td><td>2,4,6-Tribromophenol (white ppt)</td><td>Electrophilic substitution</td><td>Bromine water test</td><td>212</td></tr>
+<tr data-type="Named reaction"><td>C₆H₅ONa</td><td>(i) CO₂; (ii) H⁺</td><td>2-Hydroxybenzoic acid (salicylic acid)</td><td>Electrophilic substitution</td><td>Kolbe's reaction</td><td>212</td></tr>
+<tr data-type="Named reaction"><td>C₆H₅OH</td><td>CHCl₃ + aq NaOH, then H⁺</td><td>Salicylaldehyde</td><td>Electrophilic substitution</td><td>Reimer–Tiemann reaction</td><td>213</td></tr>
+<tr data-type="Reduction"><td>C₆H₅OH</td><td>Zn dust, heat</td><td>C₆H₆ + ZnO</td><td>Reduction</td><td>Reduction of phenol with zinc</td><td>212</td></tr>
+<tr data-type="Oxidation"><td>C₆H₅OH</td><td>Na₂Cr₂O₇ / H₂SO₄</td><td>1,4-Benzoquinone</td><td>Oxidation</td><td>Oxidation of phenol</td><td>212</td></tr>
+<tr data-type="Preparation"><td>R–X (1°) + R′ONa</td><td>Williamson synthesis</td><td>R–O–R′</td><td>SN2</td><td>Williamson ether synthesis</td><td>215</td></tr>
+<tr data-type="Dehydration"><td>2 R–OH (1°)</td><td>Conc. H₂SO₄, 413 K</td><td>R–O–R + H₂O</td><td>Intermolecular dehydration (SN2)</td><td>Ether from dehydration</td><td>215</td></tr>
+<tr data-type="Ether cleavage"><td>R–O–R′</td><td>Conc. HI, heat</td><td>R–I + R′OH</td><td>Ether cleavage</td><td>Acidic ether cleavage</td><td>217</td></tr>
+<tr data-type="Ether cleavage"><td>C₆H₅–O–CH₃</td><td>Conc. HI, heat</td><td>C₆H₅OH + CH₃I</td><td>Ether cleavage at alkyl–O bond</td><td>Cleavage of aryl alkyl ether</td><td>218</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅OCH₃ (anisole)</td><td>Br₂ in CH₃COOH</td><td>4-Bromoanisole (≈90%)</td><td>Electrophilic substitution</td><td>Bromination of anisole</td><td>219</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅OCH₃</td><td>CH₃Cl / AlCl₃</td><td>Methylanisoles (o- minor, p- major)</td><td>Electrophilic substitution</td><td>Friedel–Crafts alkylation</td><td>220</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅OCH₃</td><td>CH₃COCl / AlCl₃</td><td>Methoxyacetophenones (p- major)</td><td>Electrophilic substitution</td><td>Friedel–Crafts acylation</td><td>220</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅OCH₃</td><td>Conc. H₂SO₄ + conc. HNO₃</td><td>2-Nitroanisole (minor) + 4-nitroanisole (major)</td><td>Electrophilic substitution</td><td>Nitration of anisole</td><td>220</td></tr>
+</tbody></table></div>
+
+<h3>Intext conversions (worked in NCERT or answer key)</h3>
+<table>
+<thead><tr><th>Conversion</th><th>Route</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Ethanol + 3-methylpentan-2-ol → 2-ethoxy-3-methylpentane</td><td>Make sodium alkoxide from 3-methylpentan-2-ol, react with C₂H₅Br (from ethanol + HBr)</td><td>Intext 7.10, answer key p.225</td></tr>
+<tr><td>p-Nitrophenoxide + CH₃Br → 1-methoxy-4-nitrobenzene</td><td>Williamson with primary halide. The alternative (4-nitro-bromobenzene + CH₃ONa) fails because aryl halides do not undergo SN2</td><td>Intext 7.11, answer key p.226</td></tr>
+<tr><td>Phenol → alkyl halide (from alkyl aryl ether + HI)</td><td>Ether cleavage, see Section 2</td><td>Intext 7.12 (see Flags)</td></tr>
+</tbody></table>
+
+<h2 id="named">3. Named reactions (Unit 7)</h2>
+<details open><summary>Kolbe's reaction <span class="tag">p.212</span></summary>
+<p><strong>Equation:</strong> <span class="eq">C₆H₅ONa + CO₂ → 2-hydroxybenzoate (sodium salt); H⁺ → salicylic acid</span></p>
+<p><strong>Key point:</strong> phenoxide ion is more reactive than phenol towards electrophilic substitution, so it reacts with weak electrophile CO₂. Ortho product is main.</p>
+<p><span class="tag">Additional JEE</span> Salicylic acid is the starting material for aspirin (acetylation; p.208).</p></details>
+
+<details open><summary>Reimer–Tiemann reaction <span class="tag">p.213</span></summary>
+<p><strong>Equation:</strong> <span class="eq">C₆H₅OH + CHCl₃ + aq NaOH → intermediate (benzal chloride form) → salicylaldehyde after hydrolysis</span></p>
+<p><strong>Product:</strong> –CHO introduced at ortho position of benzene ring.</p>
+<p><span class="tag">Additional JEE</span> The intermediate is a dichloromethyl phenol derivative which is hydrolysed in alkali (NCERT intext 7.9 asks for equations).</p></details>
+
+<details open><summary>Lucas test <span class="tag">p.208</span></summary>
+<p><strong>Reagent:</strong> conc. HCl and anhydrous ZnCl₂.</p>
+<p><strong>Observation (NCERT):</strong> alcohol is soluble in the reagent; the halide formed is immiscible and gives turbidity. 3° alcohols turn turbid immediately; 1° alcohols do not at room temperature. 2° alcohols are in between (<span class="flag">Additional JEE</span>).</p></details>
+
+<details open><summary>Williamson ether synthesis <span class="tag">p.215–216</span></summary>
+<p><strong>Equation:</strong> <span class="eq">R–X + R′–O⁻Na⁺ → R–O–R′ + NaX</span></p>
+<p><strong>Key point:</strong> SN2 attack of alkoxide on primary alkyl halide. Secondary and tertiary halides lead to elimination.</p>
+<p><strong>Example (NCERT):</strong> CH₃ONa + (CH₃)₃C–Br gives only 2-methylpropene.</p></details>
+
+<details open><summary>Hydroboration–oxidation <span class="tag">p.200</span></summary>
+<p><strong>Equation:</strong> <span class="eq">3 CH₂=CH₂ + B₂H₆ → (trialkylborane); then H₂O₂ / OH⁻ → alcohol</span></p>
+<p><strong>Key point:</strong> boron attaches to carbon with more H atoms; the net addition is opposite to Markovnikov.</p></details>
+
+<details open><summary>Grignard synthesis of alcohols <span class="tag">p.201</span></summary>
+<p><strong>Rule (NCERT):</strong> methanal gives 1° alcohol; other aldehydes give 2° alcohol; ketones give 3° alcohol.</p></details>
+
+<h2 id="compare">4. Comparisons</h2>
+<details open><summary>Acidity of phenol vs alcohol (Table 7.3) <span class="tag">p.207</span></summary>
+<table>
+<thead><tr><th>Compound</th><th>pKa</th></tr></thead>
+<tbody>
+<tr><td>o-Nitrophenol</td><td>7.2</td></tr>
+<tr><td>m-Nitrophenol</td><td>8.3</td></tr>
+<tr><td>p-Nitrophenol</td><td>7.1</td></tr>
+<tr><td>Phenol</td><td>10.0</td></tr>
+<tr><td>o-Cresol</td><td>10.2</td></tr>
+<tr><td>m-Cresol</td><td>10.1</td></tr>
+<tr><td>p-Cresol</td><td>10.2</td></tr>
+<tr><td>Ethanol</td><td>15.9</td></tr>
+</tbody></table>
+<p>NCERT notes phenol is about a million times more acidic than ethanol. Electron-withdrawing groups (–NO₂) at ortho/para positions increase acidity; alkyl groups decrease it (p.207).</p></details>
+
+<details open><summary>Phenol vs anisole vs ethanol: reagents that tell them apart <span class="tag">Additional JEE</span></summary>
+<table>
+<thead><tr><th>Test</th><th>Phenol</th><th>Ethanol (1°)</th><th>Anisole / ethers</th></tr></thead>
+<tbody>
+<tr><td>Na metal</td><td>H₂ evolved</td><td>H₂ evolved</td><td>No reaction</td></tr>
+<tr><td>NaOH (aq)</td><td>Dissolves (phenoxide)</td><td>No reaction</td><td>No reaction</td></tr>
+<tr><td>Bromine water</td><td>White ppt of 2,4,6-tribromophenol</td><td>No precipitate</td><td>No precipitate (ring bromination needs ethanoic acid)</td></tr>
+<tr><td>Lucas reagent (HCl/ZnCl₂)</td><td>No alkyl halide</td><td>Turbid only on heating</td><td>Cleaved only with hot conc. HI</td></tr>
+</tbody></table>
+<p><span class="flag">Flag</span> The Na and NaOH rows are standard acidity tests consistent with NCERT (p.205–207). The bromine water and Lucas rows are standard tests not written out in NCERT for these compounds.</p></details>
+
+<details open><summary>Oxidising agents for alcohols <span class="tag">p.209–210</span></summary>
+<table>
+<thead><tr><th>Reagent</th><th>1° alcohol</th><th>2° alcohol</th><th>3° alcohol</th></tr></thead>
+<tbody>
+<tr><td>Acidified KMnO₄ (strong)</td><td>Carboxylic acid</td><td>Ketone</td><td>No oxidation; C–C cleavage under strong conditions</td></tr>
+<tr><td>CrO₃ (anhydrous)</td><td>Aldehyde</td><td>Ketone</td><td>No oxidation</td></tr>
+<tr><td>PCC</td><td>Aldehyde (good yield)</td><td>—</td><td>—</td></tr>
+<tr><td>Cu, 573 K</td><td>Aldehyde</td><td>Ketone</td><td>Dehydration to alkene</td></tr>
+</tbody></table></details>
+
+<details open><summary>Ethers: Williamson vs acid dehydration <span class="tag">p.215–216</span></summary>
+<table>
+<thead><tr><th>Feature</th><th>Williamson</th><th>Acid dehydration of alcohol</th></tr></thead>
+<tbody>
+<tr><td>Substrate</td><td>Alkoxide + primary alkyl halide</td><td>Primary alcohol only (2° / 3° favour alkene)</td></tr>
+<tr><td>Ethers possible</td><td>Symmetrical and unsymmetrical</td><td>Mainly symmetrical</td></tr>
+<tr><td>Competing reaction</td><td>Elimination with 2°/3° halide</td><td>Elimination (alkene)</td></tr>
+</tbody></table></details>
+
+<h2 id="exceptions">5. Exceptions and special cases</h2>
+<ul>
+<li>Alcohols are weaker acids than water (alkoxides are stronger bases than hydroxide, p.206).</li>
+<li>Phenol is more acidic than alcohols because the phenoxide charge is delocalised into the ring (p.206–207).</li>
+<li>Cresols are less acidic than phenol (electron-releasing methyl group) (p.207).</li>
+<li>o-Nitrophenol is steam volatile (intramolecular H-bonding); p-nitrophenol is not (intermolecular H-bonding) (p.211).</li>
+<li>Phenol undergoes halogenation without a Lewis acid because –OH strongly activates the ring (p.212).</li>
+<li>Tertiary alcohols do not undergo oxidation; they dehydrate (p.209–210).</li>
+<li>Methanol is oxidised in the body to methanal and methanoic acid, causing blindness; treatment uses dilute ethanol infusion (p.210 box).</li>
+<li>Ethers are the least reactive functional groups; they cleave only with hot conc. HI or HBr (p.217).</li>
+<li>In alkyl aryl ethers, cleavage happens at the alkyl–O bond; the aryl–O bond is stronger (p.217–218).</li>
+<li>Anisole undergoes bromination without iron(III) bromide (p.219).</li>
+</ul>
+
+<h2 id="flags">6. Flags and open items</h2>
+<div class="note">
+<p><span class="flag">Flag 1</span> <strong>Pressure difference between Units:</strong> the chlorobenzene → phenol route is given as 300 atm in Unit 6 (p.182) and 320 atm in Unit 7 (p.202). Both are the textbook figures; check the printed pages before quoting.</p>
+<p><span class="flag">Flag 2</span> <strong>Example 7.5 (p.212):</strong> products for mononitration of 3-methylphenol, dinitration, and mononitration of phenyl methanoate are figure-based. Structures not transcribed here.</p>
+<p><span class="flag">Flag 3</span> <strong>Intext 7.6 (p.213):</strong> answers are not in the answer key; products in this handbook follow NCERT's general rules (Lucas, HX, SOCl₂). Check against printed book or your teacher.</p>
+<p><span class="flag">Flag 4</span> <strong>Intext 7.12 and exercise 7.13 / 7.24:</strong> answers are drawn as figures; only partial answer text is in the key.</p>
+<p><span class="flag">Flag 5</span> <strong>Exercise 7.21 (p.223):</strong> reagents are asked for but the answer key does not list them. The table in Section 1 gives reagents consistent with NCERT text.</p>
+<p><span class="flag">Flag 6</span> <strong>Exercises 7.1, 7.2, 7.23:</strong> IUPAC names and structures are figure-based; not transcribed.</p>
+</div>
+
+</main>
+<footer>Built from NCERT Chemistry Part II, Class XII, Unit 7 (2026-27 reprint). Verify final details against the printed textbook.</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q');
+  var t=document.getElementById('type');
+  function apply(){
+    var term=q.value.trim().toLowerCase();
+    var type=t.value;
+    document.querySelectorAll('table.filterable tbody tr').forEach(function(r){
+      var okText=!term||r.textContent.toLowerCase().indexOf(term)>-1;
+      var okType=!type||r.getAttribute('data-type')===type;
+      r.classList.toggle('hidden',!(okText&&okType));
+    });
+    document.querySelectorAll('details').forEach(function(d){
+      if(term){ d.open = d.textContent.toLowerCase().indexOf(term)>-1; }
+    });
+  }
+  q.addEventListener('input',apply);
+  t.addEventListener('change',apply);
+})();
+</script>
+</body>
+</html>

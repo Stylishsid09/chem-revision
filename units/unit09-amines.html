@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Organic Reaction and Reagent Handbook: Class XII Unit 9 Amines</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b72;--line:#dcd8cf;--accent:#8a2b6b;--card:#ffffff;--hl:#fff3b0;}
+:root:not([data-theme="light"]) .x{}
+@media (prefers-color-scheme: dark){
+ :root:not([data-theme="light"]){--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);padding:12px 16px;z-index:5}
+h1{font-size:1.25rem;margin:0 0 8px}
+h2{font-size:1.15rem;color:var(--accent);margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+h3{font-size:1rem;margin:20px 0 6px}
+nav a{margin-right:12px;font-size:.9rem;color:var(--accent);text-decoration:none}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);min-width:0}
+input{flex:1 1 220px}
+main{max-width:1100px;margin:0 auto;padding:16px}
+.note{background:var(--card);border-left:4px solid var(--accent);padding:10px 14px;border-radius:6px;margin:12px 0;font-size:.92rem}
+.flag{background:var(--hl);padding:1px 5px;border-radius:4px;font-size:.8rem}
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:.9rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:600}
+.wrap{overflow-x:auto}
+code,.eq{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem;white-space:pre-wrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.hidden{display:none}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:10px;padding:0 6px;margin-left:4px;color:var(--muted)}
+footer{color:var(--muted);font-size:.8rem;padding:24px 16px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>Organic Reaction and Reagent Handbook: Class XII, Unit 9 Amines</h1>
+  <nav><a href="../index.html">&larr; Home</a><a href="#reagents">Reagents</a><a href="#reactions">Reaction table</a><a href="#named">Named reactions</a><a href="#classification">Classification</a><a href="#compare">Comparisons</a><a href="#exceptions">Exceptions</a><a href="#pending">Pending chapters</a></nav>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search reagent, reaction, name or page (e.g. Hinsberg, CuCN, p.275)">
+    <select id="type">
+      <option value="">All reaction types</option>
+      <option>Reduction</option><option>Substitution</option><option>Nucleophilic substitution</option><option>Basicity / acid-base</option><option>Acylation</option><option>Electrophilic substitution</option><option>Diazotisation</option><option>Replacement of diazo group</option><option>Coupling</option><option>Degradation</option><option>Elimination / test</option><option>Oxidation</option>
+    </select>
+  </div>
+</header>
+<main>
+
+<div class="note">
+<strong>Source and scope.</strong> This handbook covers NCERT Chemistry Part II, Class XII, Unit 9 (Amines), pp. 259–279, plus the Unit 9 answers on pp. 306 and the intext answers on p. 280. Page numbers refer to the printed textbook. Items tagged <span class="flag">Additional JEE</span> are not stated in NCERT and are included for JEE preparation only. Items tagged <span class="flag">Flag</span> need checking against the printed book.
+</div>
+
+<h2 id="reagents">1. Reagent database (Unit 9)</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reagent</th><th>Reaction type</th><th>Reacts with / where used</th><th>Transformation and products</th><th>Conditions</th><th>Special observations</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Reduction"><td>H₂ / Pd, Pt or Ni</td><td>Reduction</td><td>Nitro compounds (aromatic and alkyl)</td><td>ArNO₂ → ArNH₂; RNO₂ → RNH₂</td><td>Hydrogen gas, finely divided metal catalyst; ethanol used for H₂/Pd</td><td>Catalytic hydrogenation; also reduces nitriles (see Section 4)</td><td>262, 263</td></tr>
+<tr data-type="Reduction"><td>Sn / HCl or Fe / HCl</td><td>Reduction (metal in acid)</td><td>Nitro compounds</td><td>C₆H₅NO₂ → C₆H₅NH₂</td><td>Acidic medium; Fe/HCl is preferred</td><td>FeCl₂ hydrolyses to release HCl, so only a small amount of HCl is needed to start the reaction</td><td>262</td></tr>
+<tr data-type="Substitution"><td>Ethanolic NH₃ (excess)</td><td>Nucleophilic substitution (ammonolysis)</td><td>Alkyl and benzyl halides</td><td>R–X → RNH₂ → R₂NH → R₃N → R₄N⁺X⁻</td><td>Sealed tube, 373 K</td><td>Gives mixture of 1°, 2°, 3° amines and quaternary salt; large excess NH₃ favours 1°. Reactivity RI &gt; RBr &gt; RCl</td><td>263</td></tr>
+<tr data-type="Basicity / acid-base"><td>NaOH (strong base)</td><td>Acid-base</td><td>Ammonium salts R–NH₃⁺X⁻</td><td>Regenerates free amine RNH₂</td><td>Aqueous</td><td>Used to free amines from their salts</td><td>262, 267</td></tr>
+<tr data-type="Reduction"><td>LiAlH₄ (or H₂/Ni, Na(Hg)/C₂H₅OH for nitriles)</td><td>Reduction</td><td>Nitriles R–C≡N; amides RCONH₂</td><td>R–C≡N → R–CH₂–NH₂ (one carbon more); RCONH₂ → RCH₂NH₂ (same carbon number)</td><td>LiAlH₄ then H₂O for amides</td><td>Nitrile reduction is used for ascent of the amine series</td><td>263</td></tr>
+<tr data-type="Substitution"><td>Potassium phthalimide (from phthalimide + KOH)</td><td>Nucleophilic substitution</td><td>Alkyl halides R–X</td><td>N-alkylphthalimide, then NaOH(aq) → RNH₂</td><td>Ethanolic KOH, heat; then alkaline hydrolysis</td><td>Aryl halides do not react, so aromatic 1° amines cannot be made this way</td><td>264</td></tr>
+<tr data-type="Degradation"><td>Br₂ + NaOH (aq or ethanolic)</td><td>Degradation (Hofmann)</td><td>Primary amides RCONH₂</td><td>R–NH₂ with one carbon fewer</td><td>Bromine with excess NaOH</td><td>Alkyl or aryl group migrates from carbonyl C to N</td><td>264</td></tr>
+<tr data-type="Acylation"><td>Acid chlorides, anhydrides, esters (e.g., CH₃COCl, (CH₃CO)₂O)</td><td>Nucleophilic acyl substitution (acylation)</td><td>1° and 2° amines (aliphatic and aromatic)</td><td>Amines → amides (N-alkyl/aryl amide)</td><td>Base stronger than the amine, e.g., pyridine, to remove HCl</td><td>Tertiary amines do not react (no N–H)</td><td>270</td></tr>
+<tr data-type="Acylation"><td>C₆H₅COCl (benzoyl chloride)</td><td>Benzoylation</td><td>Amines</td><td>CH₃NH₂ → CH₃NHCOC₆H₅ (N-methylbenzamide)</td><td>Base as above</td><td>Named benzoylation</td><td>270</td></tr>
+<tr data-type="Acylation"><td>(CH₃CO)₂O / pyridine</td><td>Acetylation (protection)</td><td>Aniline</td><td>C₆H₅NH₂ → acetanilide</td><td>Pyridine</td><td>Lowers ring activation so monosubstitution can be controlled (see Section 2)</td><td>272</td></tr>
+<tr data-type="Substitution"><td>Alkyl halides (R–X)</td><td>Alkylation</td><td>Amines</td><td>Forms 2°, 3°, then quaternary ammonium salts</td><td>Refer Unit 6</td><td>Not elaborated in Unit 9</td><td>270</td></tr>
+<tr data-type="Elimination / test"><td>CHCl₃ + ethanolic KOH</td><td>Carbylamine (isocyanide) reaction</td><td>1° amines only (aliphatic and aromatic)</td><td>RNH₂ → RNC + 3KCl + 3H₂O</td><td>Heat</td><td>Foul-smelling isocyanide; 2° and 3° amines give no test. Used as a test for 1° amines</td><td>271</td></tr>
+<tr data-type="Diazotisation"><td>NaNO₂ + HCl (nitrous acid in situ)</td><td>Diazotisation</td><td>1° aliphatic and 1° aromatic amines</td><td>Aliphatic: RNH₂ → ROH + N₂ + HCl. Aromatic: ArNH₂ → ArN₂⁺Cl⁻</td><td>Aromatic: 273–278 K</td><td>Aliphatic diazonium salts are unstable. N₂ evolution is quantitative and used in estimating amino acids and proteins. 2° and 3° amines react differently</td><td>271, 274</td></tr>
+<tr data-type="Elimination / test"><td>C₆H₅SO₂Cl (Hinsberg's reagent)</td><td>Sulphonamide formation (distinction test)</td><td>1° and 2° amines; 3° amines do not react</td><td>1° gives N-alkylbenzenesulphonamide (acidic N–H, soluble in alkali). 2° gives N,N-dialkylbenzenesulphonamide (no N–H, insoluble in alkali)</td><td>Presence of base as in the textbook scheme</td><td>NCERT notes p-toluenesulphonyl chloride is now used in place of C₆H₅SO₂Cl</td><td>271–272</td></tr>
+<tr data-type="Electrophilic substitution"><td>Br₂ / H₂O</td><td>Electrophilic substitution (bromination)</td><td>Aniline</td><td>C₆H₅NH₂ → 2,4,6-tribromoaniline (white precipitate)</td><td>Room temperature, aqueous</td><td>Very high activation; no monobromination without protection</td><td>272</td></tr>
+<tr data-type="Electrophilic substitution"><td>Br₂ / CH₃COOH (on acetanilide)</td><td>Electrophilic substitution</td><td>Acetanilide</td><td>Major product p-bromoacetanilide, then H⁺ or OH⁻ → 4-bromoaniline</td><td>Acetic acid solvent</td><td>Protection route for monosubstitution</td><td>272</td></tr>
+<tr data-type="Electrophilic substitution"><td>HNO₃ / H₂SO₄ at 288 K</td><td>Electrophilic substitution (nitration)</td><td>Aniline (direct) or acetanilide (protected)</td><td>Direct: p-nitro 51%, m-nitro 47%, o-nitro 2%. Protected: p-nitroacetanilide → p-nitroaniline</td><td>288 K, strongly acidic</td><td>Direct nitration gives tarry oxidation products and meta product because anilinium ion is meta-directing</td><td>273</td></tr>
+<tr data-type="Electrophilic substitution"><td>Conc. H₂SO₄, then heat at 453–473 K</td><td>Sulphonation</td><td>Aniline</td><td>Anilinium hydrogensulphate → sulphanilic acid (p-aminobenzenesulphonic acid; exists as zwitterion)</td><td>453–473 K</td><td>Major product is para</td><td>273</td></tr>
+<tr data-type="Electrophilic substitution"><td>AlCl₃ (Lewis acid)</td><td>Friedel–Crafts (attempted)</td><td>Aniline</td><td>No Friedel–Crafts alkylation or acylation</td><td>Anhydrous AlCl₃</td><td>Aniline forms a salt with AlCl₃, putting positive charge on N, which deactivates the ring</td><td>273</td></tr>
+<tr data-type="Diazotisation"><td>H₃PO₂ (hypophosphorous acid) or C₂H₅OH</td><td>Reduction (replacement of N₂⁺ by H)</td><td>Benzenediazonium salts</td><td>ArN₂⁺Cl⁻ → ArH + N₂ (H₃PO₂ gives H₃PO₃; ethanol gives CH₃CHO)</td><td>Mild reducing agents</td><td>Removes diazo group</td><td>276</td></tr>
+<tr data-type="Replacement of diazo group"><td>Cu₂Cl₂ / HCl; Cu₂Br₂ / HBr; CuCN / KCN</td><td>Sandmeyer reaction</td><td>Benzenediazonium salts</td><td>ArCl, ArBr, ArCN + N₂</td><td>Cu(I) salt</td><td>Yield better than Gattermann</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>Cu / HCl or Cu / HBr</td><td>Gattermann reaction</td><td>Benzenediazonium salts</td><td>ArCl or ArBr + N₂ + CuX</td><td>Copper powder with halogen acid</td><td>Lower yield than Sandmeyer</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>KI</td><td>Iodination</td><td>Benzenediazonium chloride</td><td>ArI + KCl + N₂</td><td>Aqueous</td><td>Aryl iodide not made by direct iodination</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>HBF₄, then heat</td><td>Schiemann-type fluorination</td><td>Benzenediazonium chloride</td><td>ArN₂⁺BF₄⁻ precipitates; heating gives ArF + BF₃ + N₂</td><td>Heat on dry fluoroborate salt</td><td>Aryl fluoride route; aryl fluorides not made by direct halogenation</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>H₂O (warm, up to 283 K)</td><td>Hydrolysis</td><td>Benzenediazonium chloride</td><td>ArOH (phenol) + N₂ + HCl</td><td>Warming to 283 K</td><td>Diazonium salt is stable in cold, reacts with water on warming</td><td>276</td></tr>
+<tr data-type="Replacement of diazo group"><td>NaNO₂ / Cu, heat (on ArN₂⁺BF₄⁻)</td><td>Nitro replacement</td><td>Diazonium fluoroborate</td><td>ArNO₂ + N₂ + NaBF₄</td><td>Copper, heat</td><td>Route to nitroarenes via diazonium</td><td>276</td></tr>
+<tr data-type="Coupling"><td>Phenol in OH⁻ (alkaline)</td><td>Coupling (azo dye)</td><td>Benzenediazonium chloride</td><td>p-hydroxyazobenzene (orange dye)</td><td>Alkaline medium</td><td>Coupling at para position of phenol</td><td>276</td></tr>
+<tr data-type="Coupling"><td>Aniline in H⁺ (acidic)</td><td>Coupling (azo dye)</td><td>Benzenediazonium chloride</td><td>p-aminoazobenzene (yellow dye)</td><td>Acidic medium</td><td>Electrophilic substitution by diazonium ion</td><td>276</td></tr>
+</tbody></table></div>
+
+<h2 id="reactions">2. Chapterwise reaction table</h2>
+<p>Reactant → reagent / conditions → product. Reaction name and type are given at the end of each row.</p>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reactant</th><th>Reagent / conditions</th><th>Product</th><th>Reaction type</th><th>Reaction name</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Reduction"><td>C₆H₅NO₂</td><td>H₂/Pd, ethanol</td><td>C₆H₅NH₂</td><td>Reduction</td><td>Reduction of nitro compounds</td><td>262</td></tr>
+<tr data-type="Reduction"><td>C₆H₅NO₂</td><td>Sn + HCl or Fe + HCl</td><td>C₆H₅NH₂</td><td>Reduction</td><td>Reduction of nitro compounds</td><td>262</td></tr>
+<tr data-type="Substitution"><td>C₂H₅Cl</td><td>Ethanolic NH₃, sealed tube, 373 K</td><td>C₂H₅NH₂ (and higher amines)</td><td>Nucleophilic substitution</td><td>Ammonolysis</td><td>262–263</td></tr>
+<tr data-type="Substitution"><td>R–C≡N</td><td>H₂/Ni or Na(Hg)/C₂H₅OH (or LiAlH₄)</td><td>R–CH₂–NH₂</td><td>Reduction</td><td>Reduction of nitriles (ascent of series)</td><td>263</td></tr>
+<tr data-type="Reduction"><td>R–CO–NH₂</td><td>(i) LiAlH₄, (ii) H₂O</td><td>R–CH₂–NH₂</td><td>Reduction</td><td>Reduction of amides</td><td>263</td></tr>
+<tr data-type="Substitution"><td>Phthalimide + R–X</td><td>(i) KOH (ethanolic), (ii) R–X, (iii) NaOH(aq)</td><td>R–NH₂ + disodium phthalate</td><td>Nucleophilic substitution</td><td>Gabriel phthalimide synthesis</td><td>264</td></tr>
+<tr data-type="Degradation"><td>R–CONH₂</td><td>Br₂ + 4NaOH</td><td>R–NH₂ + Na₂CO₃ + 2NaBr + 2H₂O</td><td>Degradation (rearrangement)</td><td>Hofmann bromamide degradation</td><td>264</td></tr>
+<tr data-type="Degradation"><td>CH₃CH₂CH₂CONH₂ (butanamide)</td><td>Br₂ + NaOH</td><td>CH₃CH₂CH₂NH₂ (propanamine)</td><td>Degradation</td><td>Hofmann bromamide (worked Example 9.3)</td><td>265</td></tr>
+<tr data-type="Basicity / acid-base"><td>C₆H₅NH₂ + HCl</td><td>Room temperature, reversible</td><td>C₆H₅NH₃⁺Cl⁻ (anilinium chloride)</td><td>Acid-base (salt formation)</td><td>Basic character of amines</td><td>266</td></tr>
+<tr data-type="Basicity / acid-base"><td>R–NH₃⁺X⁻</td><td>NaOH</td><td>R–NH₂ + H₂O + NaX</td><td>Acid-base</td><td>Regeneration of amine from salt</td><td>267</td></tr>
+<tr data-type="Acylation"><td>C₂H₅NH₂</td><td>CH₃COCl, base</td><td>N-ethylethanamide</td><td>Nucleophilic acyl substitution</td><td>Acylation</td><td>270</td></tr>
+<tr data-type="Acylation"><td>C₆H₅NH₂</td><td>(CH₃CO)₂O</td><td>N-phenylethanamide (acetanilide)</td><td>Acylation</td><td>Acetylation</td><td>270</td></tr>
+<tr data-type="Acylation"><td>CH₃NH₂</td><td>C₆H₅COCl</td><td>CH₃NHCOC₆H₅ (N-methylbenzamide)</td><td>Acylation</td><td>Benzoylation</td><td>270</td></tr>
+<tr data-type="Elimination / test"><td>R–NH₂</td><td>CHCl₃ + 3KOH, heat</td><td>R–NC + 3KCl + 3H₂O</td><td>Test (elimination of HX)</td><td>Carbylamine reaction</td><td>271</td></tr>
+<tr data-type="Diazotisation"><td>R–NH₂ (aliphatic)</td><td>NaNO₂ + HCl</td><td>ROH + N₂ + HCl</td><td>Diazotisation then substitution</td><td>Reaction with nitrous acid (1°, aliphatic)</td><td>271</td></tr>
+<tr data-type="Diazotisation"><td>C₆H₅NH₂</td><td>NaNO₂ + 2HCl, 273–278 K</td><td>C₆H₅N₂⁺Cl⁻ + NaCl + 2H₂O</td><td>Diazotisation</td><td>Diazotisation</td><td>271, 274</td></tr>
+<tr data-type="Elimination / test"><td>C₆H₅NH₂ / R₂NH / R₃N</td><td>C₆H₅SO₂Cl</td><td>Sulphonamides (1° and 2°); no reaction for 3°</td><td>Sulphonamide formation</td><td>Hinsberg test</td><td>271–272</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅NH₂</td><td>3Br₂ / H₂O</td><td>2,4,6-tribromoaniline + 3HBr</td><td>Electrophilic substitution</td><td>Bromination</td><td>272</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅NH₂</td><td>(i) (CH₃CO)₂O/pyridine, (ii) Br₂/CH₃COOH, (iii) OH⁻ or H⁺</td><td>4-bromoaniline</td><td>Protection, substitution, deprotection</td><td>Controlled monobromination</td><td>272</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅NH₂</td><td>HNO₃, H₂SO₄, 288 K</td><td>p-nitroaniline 51%, m-nitroaniline 47%, o-nitroaniline 2%</td><td>Electrophilic substitution</td><td>Nitration (direct)</td><td>273</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅NH₂</td><td>(i) (CH₃CO)₂O/pyridine, (ii) HNO₃/H₂SO₄ 288 K, (iii) OH⁻ or H⁺</td><td>p-nitroaniline</td><td>Electrophilic substitution</td><td>Nitration (protected)</td><td>273</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅NH₂</td><td>(i) conc. H₂SO₄, (ii) 453–473 K</td><td>Sulphanilic acid</td><td>Sulphonation</td><td>Sulphonation</td><td>273</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺Cl⁻</td><td>CuCl / HCl</td><td>ArCl + N₂</td><td>Replacement of N₂⁺</td><td>Sandmeyer reaction</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺Cl⁻</td><td>CuBr / HBr</td><td>ArBr + N₂</td><td>Replacement of N₂⁺</td><td>Sandmeyer reaction</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺X⁻</td><td>CuCN / KCN</td><td>ArCN + N₂</td><td>Replacement of N₂⁺</td><td>Sandmeyer reaction</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺Cl⁻</td><td>Cu / HCl or Cu / HBr</td><td>ArCl or ArBr + N₂ + CuX</td><td>Replacement of N₂⁺</td><td>Gattermann reaction</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺Cl⁻</td><td>KI</td><td>ArI + KCl + N₂</td><td>Replacement of N₂⁺</td><td>Iodide substitution</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺Cl⁻</td><td>(i) HBF₄, (ii) heat</td><td>ArF + BF₃ + N₂</td><td>Replacement of N₂⁺</td><td>Fluoride substitution (via ArN₂⁺BF₄⁻)</td><td>275</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺Cl⁻</td><td>H₃PO₂ + H₂O</td><td>ArH + N₂ + H₃PO₃ + HCl</td><td>Reductive removal</td><td>Replacement of diazo group by H</td><td>276</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺Cl⁻</td><td>C₂H₅OH</td><td>ArH + N₂ + CH₃CHO + HCl</td><td>Reductive removal</td><td>Replacement of diazo group by H</td><td>276</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺Cl⁻</td><td>H₂O (warm, ≤283 K)</td><td>ArOH + N₂ + HCl</td><td>Hydrolysis</td><td>Replacement by hydroxyl</td><td>276</td></tr>
+<tr data-type="Replacement of diazo group"><td>ArN₂⁺BF₄⁻</td><td>NaNO₂, Cu, heat</td><td>ArNO₂ + N₂ + NaBF₄</td><td>Replacement of N₂⁺</td><td>Replacement by –NO₂</td><td>276</td></tr>
+<tr data-type="Coupling"><td>C₆H₅N₂⁺Cl⁻ + C₆H₅OH</td><td>OH⁻</td><td>p-hydroxyazobenzene (orange) + HCl + H₂O</td><td>Coupling (electrophilic substitution)</td><td>Coupling reaction / azo dye</td><td>276</td></tr>
+<tr data-type="Coupling"><td>C₆H₅N₂⁺Cl⁻ + C₆H₅NH₂</td><td>H⁺</td><td>p-aminoazobenzene (yellow) + HCl + H₂O</td><td>Coupling (electrophilic substitution)</td><td>Coupling reaction / azo dye</td><td>276</td></tr>
+</tbody></table></div>
+
+<h3>Intext and exercise conversions with worked routes</h3>
+<table>
+<thead><tr><th>Conversion</th><th>Route</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>C₆H₅–CH₂–Cl → C₆H₅–CH₂–CH₂–NH₂</td><td>NaCN (ethanolic) → C₆H₅CH₂CN; then H₂/Ni</td><td>Example 9.2 (p.264)</td></tr>
+<tr><td>CH₃CH₂Cl → CH₃CH₂CH₂NH₂</td><td>NaCN (ethanolic) → CH₃CH₂CN; reduction</td><td>Example 9.2 (p.264)</td></tr>
+<tr><td>4-nitrotoluene → 2-bromobenzoic acid</td><td>(i) Br₂; (ii) Sn/HCl; (iii) NaNO₂/HCl 273–278 K; (iv) H₂O, H₃PO₂; (v) KMnO₄/OH⁻</td><td>Example 9.5 (p.277)</td></tr>
+<tr><td>Cl–(CH₂)₄–Cl → hexane-1,6-diamine</td><td>Cyanide substitution, then reduction</td><td>Intext 9.3 (p.265). Route not spelled out in NCERT</td></tr>
+<tr><td>Benzene → N,N-dimethylaniline</td><td>Nitration → reduction → alkylation</td><td>Intext 9.3 (p.265). Route not spelled out in NCERT</td></tr>
+<tr><td>3-methylaniline → 3-nitrotoluene</td><td>Diazotisation then replacement of N₂⁺ by NO₂ (via BF₄⁻ salt)</td><td>Intext 9.9 (p.277)</td></tr>
+<tr><td>Aniline → 1,3,5-tribromobenzene</td><td>Diazotisation then bromination, then removal of N₂⁺ by H₃PO₂</td><td>Intext 9.9 (p.277)</td></tr>
+</tbody></table>
+
+<h2 id="named">3. Named reactions (Unit 9)</h2>
+<details open><summary>Gabriel phthalimide synthesis <span class="tag">p.264</span></summary>
+<p><strong>Equation:</strong> <span class="eq">C₆H₄(CO)₂NH + KOH → C₆H₄(CO)₂NK⁺ ; C₆H₄(CO)₂NK + R–X → C₆H₄(CO)₂NR ; C₆H₄(CO)₂NR + NaOH(aq) → RNH₂ + disodium phthalate</span></p>
+<p><strong>Reagents:</strong> phthalimide, ethanolic KOH, alkyl halide, aqueous NaOH.</p>
+<p><strong>Substrate:</strong> primary alkyl or benzyl halide. Aryl halides do not react with the phthalimide anion.</p>
+<p><strong>Major product:</strong> primary amine.</p>
+<p><strong>Limitation (NCERT):</strong> aromatic primary amines cannot be prepared by this method.</p>
+<p><span class="tag">Additional JEE</span> Secondary alkyl halides give poor yields (elimination competes).</p>
+<p><span class="tag">Additional JEE</span> Common question pattern: identify which amine is produced from a given alkyl halide, or which starting material gives aniline (answer: none by this route).</p></details>
+
+<details open><summary>Hofmann bromamide degradation <span class="tag">p.264–265</span></summary>
+<p><strong>Equation:</strong> <span class="eq">R–CO–NH₂ + Br₂ + 4NaOH → R–NH₂ + Na₂CO₃ + 2NaBr + 2H₂O</span></p>
+<p><strong>Reagents:</strong> Br₂, NaOH (aqueous or ethanolic).</p>
+<p><strong>Substrate:</strong> primary amide (aliphatic or aromatic).</p>
+<p><strong>Mechanism concept (NCERT):</strong> migration of the alkyl or aryl group from the carbonyl carbon to nitrogen.</p>
+<p><strong>Product:</strong> amine with one carbon less than the amide. Example 9.3: butanamide gives propanamine; benzamide gives aniline.</p>
+<p><span class="tag">Additional JEE</span> Product carbon count is a fast check: amide carbons minus one equals amine carbons. Spelling: NCERT uses "Hoffmann" in the heading and "Hofmann" in exercise 9.7. <span class="flag">Flag</span> Confirm spelling against the printed exercise.</p></details>
+
+<details open><summary>Carbylamine reaction (isocyanide test) <span class="tag">p.271</span></summary>
+<p><strong>Equation:</strong> <span class="eq">R–NH₂ + CHCl₃ + 3KOH → R–NC + 3KCl + 3H₂O (heat)</span></p>
+<p><strong>Reagents:</strong> chloroform, ethanolic KOH, heat.</p>
+<p><strong>Applies to:</strong> aliphatic and aromatic primary amines. Not 2° or 3°.</p>
+<p><strong>Use:</strong> test for primary amines (foul-smelling isocyanide is the observation).</p>
+<p><span class="tag">Additional JEE</span> Common distractor: a 2° amine gives no isocyanide, so it can be used to exclude a structure.</p></details>
+
+<details open><summary>Diazotisation <span class="tag">p.274</span></summary>
+<p><strong>Equation:</strong> <span class="eq">C₆H₅NH₂ + NaNO₂ + 2HCl → C₆H₅N₂⁺Cl⁻ + NaCl + 2H₂O (273–278 K)</span></p>
+<p><strong>Reagents:</strong> NaNO₂ and HCl (nitrous acid generated in situ).</p>
+<p><strong>Conditions:</strong> low temperature, 273–278 K. The salt is used immediately because it is unstable.</p>
+<p><strong>Aliphatic contrast (NCERT p.271):</strong> RNH₂ gives unstable alkyl diazonium salt, which gives ROH and N₂ quantitatively.</p></details>
+
+<details open><summary>Sandmeyer reaction <span class="tag">p.275</span></summary>
+<p><strong>Equations:</strong> <span class="eq">ArN₂⁺Cl⁻ + CuCl/HCl → ArCl + N₂ ; ArN₂⁺Br⁻ + CuBr/HBr → ArBr + N₂ ; ArN₂⁺X⁻ + CuCN/KCN → ArCN + N₂</span></p>
+<p><strong>Reagents:</strong> Cu(I) halide or cyanide with corresponding acid.</p>
+<p><strong>Substrate:</strong> arenediazonium salt.</p>
+<p><strong>Note (NCERT):</strong> yield is better than in the Gattermann reaction.</p>
+<p><span class="tag">Additional JEE</span> Cyanobenzene is made this way because direct SN on chlorobenzene does not work (NCERT p.276).</p></details>
+
+<details open><summary>Gattermann reaction <span class="tag">p.275</span></summary>
+<p><strong>Equation:</strong> <span class="eq">ArN₂⁺Cl⁻ + Cu/HCl → ArCl + N₂ + CuX</span></p>
+<p><strong>Difference from Sandmeyer:</strong> copper powder is used instead of Cu(I) salt. Yield is lower.</p></details>
+
+<details open><summary>Coupling reaction (azo dye formation) <span class="tag">p.276</span></summary>
+<p><strong>Equations:</strong> <span class="eq">C₆H₅N₂⁺Cl⁻ + C₆H₅OH (OH⁻) → p-HO–C₆H₄–N=N–C₆H₅ (orange dye) ; C₆H₅N₂⁺Cl⁻ + C₆H₅NH₂ (H⁺) → p-H₂N–C₆H₄–N=N–C₆H₅ (yellow dye)</span></p>
+<p><strong>Mechanism:</strong> diazonium ion acts as electrophile at the para position of the coupling partner (NCERT calls this electrophilic substitution).</p>
+<p><span class="tag">Additional JEE</span> Medium rule: phenol couples in alkaline medium (phenoxide is more reactive); aniline couples in acidic medium. These conditions are stated in the textbook scheme, but the reason is the standard JEE explanation, not stated in NCERT.</p></details>
+
+<details open><summary>Hinsberg test <span class="tag">p.271–272</span></summary>
+<p><strong>Reagent:</strong> benzenesulphonyl chloride (Hinsberg's reagent). p-toluenesulphonyl chloride is used now.</p>
+<p><strong>Results (NCERT):</strong></p>
+<ul>
+<li>1° amine: N-alkylbenzenesulphonamide, acidic N–H, soluble in alkali.</li>
+<li>2° amine: N,N-dialkylbenzenesulphonamide, no N–H, insoluble in alkali.</li>
+<li>3° amine: no reaction.</li>
+</ul>
+<p><span class="tag">Additional JEE</span> Used for separating mixtures of amines (NCERT p.272).</p></details>
+
+<details open><summary>Ammonolysis <span class="tag">p.262–263</span></summary>
+<p><strong>Equation:</strong> <span class="eq">R–X + NH₃ → R–NH₃⁺X⁻ ; R–NH₃⁺X⁻ + NaOH → RNH₂ + NaX + H₂O</span></p>
+<p><strong>Conditions:</strong> ethanolic NH₃, sealed tube, 373 K.</p>
+<p><strong>Limitation:</strong> mixture of 1°, 2°, 3° amines and quaternary ammonium salt. Excess NH₃ favours 1°.</p></details>
+
+<h2 id="classification">4. Reaction classification (Unit 9)</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Category</th><th>Reactions in Unit 9</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Reduction"><td>Reduction</td><td>Nitro → amine (H₂/catalyst; Sn or Fe with HCl); nitrile → amine; amide → amine (LiAlH₄); diazonium → arene (H₃PO₂, ethanol)</td><td>262, 263, 276</td></tr>
+<tr data-type="Nucleophilic substitution"><td>Nucleophilic substitution</td><td>Ammonolysis; Gabriel synthesis; acylation of amines</td><td>262, 264, 270</td></tr>
+<tr data-type="Acylation"><td>Acylation</td><td>Amines with acid chlorides, anhydrides, esters; benzoylation</td><td>270</td></tr>
+<tr data-type="Basicity / acid-base"><td>Acid-base</td><td>Salt formation with HCl; regeneration with NaOH</td><td>266, 267</td></tr>
+<tr data-type="Degradation"><td>Degradation / rearrangement</td><td>Hofmann bromamide degradation</td><td>264</td></tr>
+<tr data-type="Electrophilic substitution"><td>Electrophilic substitution (on aromatic ring)</td><td>Bromination, nitration, sulphonation of aniline; coupling (azo)</td><td>272–276</td></tr>
+<tr data-type="Diazotisation"><td>Diazotisation</td><td>Aromatic 1° amine with NaNO₂/HCl at 273–278 K</td><td>271, 274</td></tr>
+<tr data-type="Replacement of diazo group"><td>Replacement of N₂ (displacement)</td><td>Sandmeyer, Gattermann, KI, HBF₄/heat, H₂O, NaNO₂/Cu</td><td>275–276</td></tr>
+<tr data-type="Elimination / test"><td>Test / elimination of HX</td><td>Carbylamine; Hinsberg sulphonamide formation</td><td>271–272</td></tr>
+<tr data-type="Coupling"><td>Coupling</td><td>Azo dye formation with phenol and aniline</td><td>276</td></tr>
+</tbody></table></div>
+
+<h2 id="compare">5. Reagent comparisons</h2>
+<details open><summary>Aliphatic vs aromatic amine with nitrous acid <span class="tag">p.271</span></summary>
+<table>
+<thead><tr><th>Feature</th><th>Aliphatic 1° (RNH₂)</th><th>Aromatic 1° (ArNH₂)</th></tr></thead>
+<tbody>
+<tr><td>Diazonium stability</td><td>Highly unstable</td><td>Stable for a short time at 273–278 K</td></tr>
+<tr><td>Main product</td><td>ROH with N₂ evolved</td><td>Diazonium salt, used further</td></tr>
+<tr><td>Use</td><td>Estimation of amino acids and proteins by N₂ volume</td><td>Synthesis of aromatic compounds (Sandmeyer, coupling, etc.)</td></tr>
+</tbody></table></details>
+
+<details open><summary>Hinsberg behaviour: 1° vs 2° vs 3° <span class="tag">p.271–272</span></summary>
+<table>
+<thead><tr><th>Amine class</th><th>Product with C₆H₅SO₂Cl</th><th>Solubility in alkali</th></tr></thead>
+<tbody>
+<tr><td>Primary</td><td>Sulphonamide with N–H</td><td>Soluble</td></tr>
+<tr><td>Secondary</td><td>Sulphonamide with no N–H</td><td>Insoluble</td></tr>
+<tr><td>Tertiary</td><td>No reaction</td><td>—</td></tr>
+</tbody></table></details>
+
+<details open><summary>Ring-substitution control: aniline vs acetanilide <span class="tag">p.272–273</span></summary>
+<table>
+<thead><tr><th>Feature</th><th>Aniline (–NH₂)</th><th>Acetanilide (–NHCOCH₃)</th></tr></thead>
+<tbody>
+<tr><td>Activating effect</td><td>Very strong, ortho/para</td><td>Weaker (lone pair shared with C=O)</td></tr>
+<tr><td>Bromination with Br₂/H₂O</td><td>2,4,6-tribromoaniline</td><td>Monobromination possible</td></tr>
+<tr><td>Nitration</td><td>Tarry products, meta product from anilinium ion</td><td>p-nitro is major</td></tr>
+</tbody></table></details>
+
+<details open><summary>Sandmeyer vs Gattermann <span class="tag">p.275</span></summary>
+<table>
+<thead><tr><th>Feature</th><th>Sandmeyer</th><th>Gattermann</th></tr></thead>
+<tbody>
+<tr><td>Copper source</td><td>Cu(I) salt (Cu₂Cl₂, Cu₂Br₂, CuCN)</td><td>Copper powder</td></tr>
+<tr><td>Yield</td><td>Better</td><td>Lower</td></tr>
+</tbody></table></details>
+
+<details open><summary>Basic strength: NCERT pKb data <span class="tag">p.267</span></summary>
+<table>
+<thead><tr><th>Amine</th><th>pKb</th></tr></thead>
+<tbody>
+<tr><td>Methanamine</td><td>3.38</td></tr>
+<tr><td>N-Methylmethanamine</td><td>3.27</td></tr>
+<tr><td>N,N-Dimethylmethanamine</td><td>4.22</td></tr>
+<tr><td>Ethanamine</td><td>3.29</td></tr>
+<tr><td>N-Ethylethanamine</td><td>3.00</td></tr>
+<tr><td>N,N-Diethylethanamine</td><td>3.25</td></tr>
+<tr><td>Benzenamine (aniline)</td><td>9.38</td></tr>
+<tr><td>Phenylmethanamine</td><td>4.70</td></tr>
+<tr><td>N-Methylaniline</td><td>9.30</td></tr>
+<tr><td>N,N-Dimethylaniline</td><td>8.92</td></tr>
+</tbody></table>
+<p>NCERT states the pKb of ammonia is 4.75. Aliphatic amines are stronger bases than ammonia. Aromatic amines are weaker. Electron-releasing groups (–OCH₃, –CH₃) increase basicity of substituted anilines. Electron-withdrawing groups (–NO₂, –SO₃H, –COOH, –X) decrease it (p.269).</p>
+<p><span class="tag">Additional JEE</span> Order in water: (C₂H₅)₂NH &gt; C₂H₅NH₂ &gt; NH₃ &gt; C₆H₅NH₂ (Example 9.4, p.270). Order in gas phase: 3° &gt; 2° &gt; 1° &gt; NH₃ (NCERT p.268).</p></details>
+
+<h2 id="exceptions">6. Exceptions and special cases</h2>
+<ul>
+<li>Aromatic primary amines cannot be made by Gabriel synthesis, because aryl halides do not undergo nucleophilic substitution with the phthalimide anion (p.264).</li>
+<li>Ammonolysis gives mixtures; primary amine is obtained as major product only with large excess NH₃ (p.263).</li>
+<li>Aryl fluorides and iodides cannot be prepared by direct halogenation. Cyanobenzene cannot be made by SN on chlorobenzene but can be made from diazonium salt (p.276).</li>
+<li>Friedel–Crafts alkylation and acylation fail on aniline because AlCl₃ salt formation deactivates the ring (p.273).</li>
+<li>Direct nitration of aniline gives meta product because the anilinium ion is meta-directing (p.273).</li>
+<li>Aliphatic amines with bulky groups show steric effects that change the order of basicity in water (p.269).</li>
+<li>Aliphatic diazonium salts are unstable; aromatic ones are stable only in cold solution (p.274).</li>
+</ul>
+
+<h2 id="pending">7. Pending chapters and open items</h2>
+<div class="note">
+<p>The following uploaded chapters have text layers and are not yet processed into this handbook: Unit 6 Haloalkanes and Haloarenes (lech201), Unit 7 Alcohols, Phenols and Ethers (lech202), Unit 8 Aldehydes, Ketones and Carboxylic Acids (lech203), and Unit 10 Biomolecules (lech205). Answer keys for Units 7–9 are in lech2an (pp. 303–306).</p>
+<p><span class="flag">Flag</span> The uploaded prompt asks for Part 3 (chapterwise reaction tables for all chapters), Part 4 (named reactions for all chapters), Part 6 (comparisons), Part 7 (master reagent index across chapters) and the downloadable handbook. Those need the other chapters first.</p>
+<p><span class="flag">Flag</span> Two answer-key items may need checking against the printed book: the statement "rises upto 283 K" for hydrolysis of diazonium salts (p.276), and the Gattermann reaction equation printed with CuX as a by-product.</p>
+</div>
+
+</main>
+<footer>Built from NCERT Chemistry Part II, Class XII, Unit 9 (2026-27 reprint). Verify final details against the printed textbook.</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q');
+  var t=document.getElementById('type');
+  function apply(){
+    var term=q.value.trim().toLowerCase();
+    var type=t.value;
+    document.querySelectorAll('table.filterable tbody tr').forEach(function(r){
+      var text=r.textContent.toLowerCase();
+      var okText=!term||text.indexOf(term)>-1;
+      var okType=!type||r.getAttribute('data-type')===type;
+      r.classList.toggle('hidden',!(okText&&okType));
+    });
+    document.querySelectorAll('details').forEach(function(d){
+      if(term){ d.open = d.textContent.toLowerCase().indexOf(term)>-1; }
+    });
+  }
+  q.addEventListener('input',apply);
+  t.addEventListener('change',apply);
+})();
+</script>
+</body>
+</html>

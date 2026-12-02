@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reaction and Reagent Handbook: Class XII Unit 8 Aldehydes, Ketones and Carboxylic Acids</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b72;--line:#dcd8cf;--accent:#8a2b6b;--card:#ffffff;--hl:#fff3b0;}
+@media (prefers-color-scheme: dark){
+ :root:not([data-theme="light"]){--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);padding:12px 16px;z-index:5}
+h1{font-size:1.25rem;margin:0 0 8px}
+h2{font-size:1.15rem;color:var(--accent);margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+h3{font-size:1rem;margin:20px 0 6px}
+nav a{margin-right:12px;font-size:.9rem;color:var(--accent);text-decoration:none}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);min-width:0}
+input{flex:1 1 220px}
+main{max-width:1100px;margin:0 auto;padding:16px}
+.note{background:var(--card);border-left:4px solid var(--accent);padding:10px 14px;border-radius:6px;margin:12px 0;font-size:.92rem}
+.flag{background:var(--hl);padding:1px 5px;border-radius:4px;font-size:.8rem}
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:.9rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:600}
+.wrap{overflow-x:auto}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem;white-space:pre-wrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.hidden{display:none}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:10px;padding:0 6px;margin-left:4px;color:var(--muted)}
+footer{color:var(--muted);font-size:.8rem;padding:24px 16px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>Organic Reaction and Reagent Handbook: Class XII, Unit 8 Aldehydes, Ketones and Carboxylic Acids</h1>
+  <nav><a href="../index.html">&larr; Home</a><a href="#reagents">Reagents</a><a href="#reactions">Reaction table</a><a href="#named">Named reactions</a><a href="#compare">Comparisons</a><a href="#exceptions">Exceptions</a><a href="#flags">Flags</a></nav>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search reagent, reaction, name or page (e.g. Tollens, aldol, Rosenmund, p.245)">
+    <select id="type">
+      <option value="">All reaction types</option>
+      <option>Oxidation</option><option>Reduction</option><option>Preparation</option><option>Nucleophilic addition</option><option>Condensation</option><option>Disproportionation</option><option>Electrophilic substitution</option><option>Acidity</option><option>Esterification</option><option>Substitution (α-H)</option><option>Decarboxylation</option><option>Test</option>
+    </select>
+  </div>
+</header>
+<main>
+
+<div class="note">
+<strong>Source and scope.</strong> NCERT Chemistry Part II, Class XII, Unit 8 (pp. 227–258, printed page numbers). Answers to some intext questions and exercises are in the uploaded answer key (lech2an, pp. 305–306). Figure-only reactions were checked against rendered page images (pp. 232, 233, 241, 243, 247). Items tagged <span class="flag">Additional JEE</span> are not stated in NCERT. Items tagged <span class="flag">Flag</span> need checking against the printed book.
+</div>
+
+<h2 id="reagents">1. Reagent database</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reagent</th><th>Reaction type</th><th>Use cases (where used)</th><th>Transformation and products</th><th>Conditions</th><th>Special observations</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Oxidation"><td>PCC (pyridinium chlorochromate, C₅H₅NH⁺CrO₃Cl⁻)</td><td>Oxidation of 1° alcohol to aldehyde</td><td>Good-yield conversion of primary alcohols to aldehydes without over-oxidation</td><td>RCH₂OH → RCHO (e.g., CH₃CH=CHCH₂OH → CH₃CH=CHCHO; hexan-1-ol → hexanal, Example 8.1 i)</td><td>As stated</td><td>Complex of CrO₃ with pyridine and HCl (Unit 7)</td><td>232, 234</td></tr>
+<tr data-type="Oxidation"><td>Anhydrous CrO₃</td><td>Oxidation of 2° alcohols to ketones</td><td>Making ketones from secondary alcohols (cyclohexanol → cyclohexanone, Example 8.1 ii)</td><td>R₂CHOH → R₂C=O</td><td>Anhydrous medium</td><td>Anhydrous medium stops oxidation at aldehyde stage (Unit 7)</td><td>234</td></tr>
+<tr data-type="Preparation"><td>Alcohol vapour over heated Ag or Cu</td><td>Dehydrogenation</td><td>Industrial preparation of volatile aldehydes and ketones</td><td>1° alcohol → aldehyde; 2° alcohol → ketone</td><td>Heavy metal catalyst (Ag or Cu); vapour phase</td><td>Suitable only for volatile alcohols (p.231)</td><td>231</td></tr>
+<tr data-type="Preparation"><td>O₃, then Zn dust / H₂O</td><td>Ozonolysis of alkenes</td><td>Making aldehydes and/or ketones from alkenes; mixture depends on alkene substitution</td><td>C=C → C=O (ketone or aldehyde)</td><td>Ozonolysis; zinc and water work-up</td><td>Product type depends on substitution pattern (Example 8.1 vi)</td><td>231–232</td></tr>
+<tr data-type="Preparation"><td>H₂O with H₂SO₄ and HgSO₄ (catalyst)</td><td>Hydration of alkynes</td><td>Acetaldehyde from ethyne; ketones from other alkynes</td><td>HC≡CH → CH₃CHO; RC≡CR′ → ketone</td><td>Acid and Hg²⁺ catalyst</td><td>Only ethyne gives an aldehyde (p.232)</td><td>232</td></tr>
+<tr data-type="Preparation"><td>H₂ with Pd on BaSO₄ (Rosenmund catalyst)</td><td>Rosenmund reduction</td><td>Converting acyl chlorides to aldehydes</td><td>RCOCl → RCHO + HCl</td><td>Pd–BaSO₄ catalyst</td><td>Named reaction (p.232)</td><td>232</td></tr>
+<tr data-type="Reduction"><td>SnCl₂ + HCl (then H₂O)</td><td>Stephen reaction</td><td>Converting nitriles to aldehydes via imine salt</td><td>RCN → RCH=NH → RCHO</td><td>Stannous chloride in HCl; hydrolysis</td><td>Named reaction (p.232)</td><td>232</td></tr>
+<tr data-type="Reduction"><td>DIBAL-H (diisobutylaluminium hydride), then H₂O</td><td>Selective reduction to imine, then hydrolysis to aldehyde</td><td>Nitriles and esters → aldehydes (esters: ester → aldehyde + alcohol)</td><td>RCN → RCHO; RCOOR′ → RCHO</td><td>Followed by aqueous hydrolysis</td><td>Partial reduction stops at aldehyde level (p.232)</td><td>232</td></tr>
+<tr data-type="Oxidation"><td>CrO₂Cl₂ (chromyl chloride), CS₂, then H₃O⁺</td><td>Etard reaction</td><td>Oxidising toluene side chain to benzaldehyde without going to benzoic acid</td><td>C₆H₅CH₃ → chromium complex → C₆H₅CHO</td><td>CS₂ solvent; hydrolysis</td><td>Methyl group converted to a complex that is hard to oxidise further (p.232–233)</td><td>232–233</td></tr>
+<tr data-type="Oxidation"><td>CrO₃ with (CH₃CO)₂O at 273–283 K, then H₃O⁺ / heat</td><td>Oxidation via benzylidene diacetate</td><td>Making benzaldehyde (and substituted benzaldehydes) from toluene</td><td>C₆H₅CH₃ → C₆H₅CH(OCOCH₃)₂ → C₆H₅CHO</td><td>273–283 K in acetic anhydride</td><td>Aqueous acid hydrolysis of the diacetate (p.233)</td><td>233</td></tr>
+<tr data-type="Preparation"><td>Cl₂ / hν (side chain), then H₂O at 373 K</td><td>Side chain chlorination and hydrolysis</td><td>Commercial manufacture of benzaldehyde</td><td>C₆H₅CH₃ → C₆H₅CHCl₂ (benzal chloride) → C₆H₅CHO</td><td>Light; 373 K for hydrolysis</td><td>Commercial method (p.233)</td><td>233</td></tr>
+<tr data-type="Preparation"><td>CO + HCl with anhyd. AlCl₃ (or CuCl)</td><td>Gattermann–Koch reaction</td><td>Formylation of benzene or substituted benzenes</td><td>C₆H₆ → C₆H₅CHO</td><td>Anhydrous AlCl₃ or cuprous chloride</td><td>Named reaction (p.233)</td><td>233</td></tr>
+<tr data-type="Preparation"><td>R₂Cd (dialkylcadmium, from CdCl₂ + RMgX)</td><td>Ketone synthesis from acyl chloride</td><td>Making ketones from acyl chlorides without over-addition</td><td>2 R′COCl + R₂Cd → 2 R′COR + CdCl₂</td><td>Prepared from CdCl₂ and Grignard reagent</td><td><span class="tag">Additional JEE</span> Dialkylcadmium is used rather than RMgX so that the ketone is not further attacked (not stated in NCERT)</td><td>233</td></tr>
+<tr data-type="Preparation"><td>RMgX, then H₃O⁺ (on a nitrile)</td><td>Grignard addition to nitrile</td><td>Making ketones from nitriles</td><td>R′CN + RMgX → imine salt → R′COR</td><td>Hydrolysis after addition</td><td>Route to ketones (p.234)</td><td>234</td></tr>
+<tr data-type="Preparation"><td>R′COCl + benzene (or substituted benzene), anhyd. AlCl₃</td><td>Friedel–Crafts acylation</td><td>Making aryl ketones (e.g., acetophenone)</td><td>C₆H₆ + RCOCl → C₆H₅COR + HCl</td><td>Anhydrous AlCl₃ (Lewis acid)</td><td>Named reaction (p.234). Does not work with carboxylic acid substituents (see Section 5)</td><td>234</td></tr>
+<tr data-type="Nucleophilic addition"><td>HCN with base (CN⁻ catalyst)</td><td>Cyanohydrin formation</td><td>Making cyanohydrins, which are synthetic intermediates</td><td>R₂C=O + HCN → R₂C(OH)CN</td><td>Base catalysis; pure HCN is too slow</td><td>Cyclohexanone gives cyanohydrin well; 2,2,6-trimethylcyclohexanone does not (Ex. 8.18 i)</td><td>236</td></tr>
+<tr data-type="Nucleophilic addition"><td>NaHSO₃ (sodium hydrogensulphite)</td><td>Bisulphite addition (separation)</td><td>Separation and purification of aldehydes (most aldehydes react; most ketones do not)</td><td>RCHO + NaHSO₃ → addition compound (water soluble)</td><td>Reversed by dilute mineral acid or alkali</td><td>Equilibrium lies right for most aldehydes, left for most ketones (steric) (p.237)</td><td>237</td></tr>
+<tr data-type="Nucleophilic addition"><td>Monohydric alcohol + dry HCl</td><td>Acetal formation</td><td>Making acetals from aldehydes; protection of carbonyl groups</td><td>RCHO + 2 R′OH → RCH(OR′)₂ + H₂O (via hemiacetal)</td><td>Dry HCl catalyst</td><td>Acetals hydrolyse back with aqueous mineral acid (p.237)</td><td>237–238</td></tr>
+<tr data-type="Nucleophilic addition"><td>Ethylene glycol + dry HCl</td><td>Ketal formation (cyclic)</td><td>Making ethylene glycol ketals from ketones</td><td>R₂C=O + HOCH₂CH₂OH → cyclic ketal</td><td>Dry HCl</td><td>Ketals hydrolyse with aqueous mineral acid (p.238)</td><td>237–238</td></tr>
+<tr data-type="Nucleophilic addition"><td>NH₂–Z (NH₃, R–NH₂, NH₂OH, NH₂NH₂, C₆H₅NHNH₂, 2,4-DNPH, NH₂CONHNH₂ (semicarbazide))</td><td>Addition–elimination (N-substituted derivatives)</td><td>Forming imines, Schiff's bases, oximes, hydrazones, phenylhydrazones, 2,4-DNP-hydrazones, semicarbazones</td><td>R₂C=O + H₂N–Z → R₂C=N–Z + H₂O (Table 8.2)</td><td>Reversible; acid-catalysed</td><td>2,4-DNP derivatives are yellow, orange or red solids used for characterisation (p.238)</td><td>237–238</td></tr>
+<tr data-type="Reduction"><td>NaBH₄ or LiAlH₄, or H₂ / metal catalyst</td><td>Reduction to alcohols</td><td>Aldehydes → 1° alcohols; ketones → 2° alcohols</td><td>RCHO → RCH₂OH; R₂CO → R₂CHOH</td><td>As stated</td><td>Same reagents as Unit 7 (p.238)</td><td>238</td></tr>
+<tr data-type="Reduction"><td>Zn–Hg with conc. HCl</td><td>Clemmensen reduction</td><td>Reducing C=O to CH₂ (aldehydes and ketones)</td><td>R₂C=O → R₂CH₂</td><td>Conc. HCl, zinc amalgam</td><td>Acidic conditions (NCERT). Substrate limitations are not discussed in NCERT</td><td>238–239</td></tr>
+<tr data-type="Reduction"><td>NH₂NH₂ (hydrazine), then KOH or NaOH in high-boiling solvent (ethylene glycol), heat</td><td>Wolff–Kishner reduction</td><td>Reducing C=O to CH₂ under basic conditions</td><td>R₂C=O → R₂CH₂ (via hydrazone)</td><td>Strong base; high boiling solvent; heat</td><td>Complement to Clemmensen (basic instead of acidic) (p.239)</td><td>239</td></tr>
+<tr data-type="Oxidation"><td>Tollens' reagent (ammoniacal AgNO₃)</td><td>Mild oxidation; test for aldehydes</td><td>Distinguishing aldehydes from ketones (silver mirror)</td><td>RCHO → RCOO⁻ + Ag (silver mirror)</td><td>Warm; alkaline medium</td><td>Mild oxidant; aldehydes oxidised (p.239)</td><td>239</td></tr>
+<tr data-type="Oxidation"><td>Fehling's reagent (CuSO₄ + alkaline sodium potassium tartrate)</td><td>Mild oxidation; test for aliphatic aldehydes</td><td>Distinguishing aliphatic aldehydes from ketones and aromatic aldehydes</td><td>RCHO → RCOO⁻ + Cu₂O (reddish brown ppt)</td><td>Heat; equal volumes of solutions A and B mixed before use</td><td>Aromatic aldehydes do not respond (p.239)</td><td>239</td></tr>
+<tr data-type="Oxidation"><td>NaOI / I₂ + NaOH (haloform reaction)</td><td>Haloform oxidation of methyl ketones; iodoform test</td><td>Detecting CH₃CO– or CH₃CH(OH)– groups; making one-carbon-shorter carboxylic acids</td><td>R–CO–CH₃ → R–COONa + CHI₃ (yellow ppt)</td><td>Sodium hypohalite or hypoiodite; alkaline</td><td>Does not affect C=C. Iodoform test (p.240)</td><td>240</td></tr>
+<tr data-type="Oxidation"><td>Conc. HNO₃ / H₂SO₄ at 273–283 K (on benzaldehyde)</td><td>Electrophilic nitration (meta-directing)</td><td>Making m-nitrobenzaldehyde</td><td>C₆H₅CHO → m-O₂N–C₆H₄–CHO</td><td>273–283 K</td><td>CHO group is deactivating and meta-directing (p.243)</td><td>243</td></tr>
+<tr data-type="Condensation"><td>Dilute alkali (dil. NaOH) or Ba(OH)₂</td><td>Aldol condensation</td><td>Forming β-hydroxy aldehydes (aldol) and β-hydroxy ketones (ketol), then α,β-unsaturated carbonyl compounds</td><td>2 CH₃CHO → CH₃CH(OH)CH₂CHO → CH₃CH=CHCHO (but-2-enal)</td><td>Dilute base; heat for dehydration</td><td>Needs at least one α-H (p.241)</td><td>241</td></tr>
+<tr data-type="Condensation"><td>Mixture of two carbonyl compounds with dilute alkali</td><td>Cross aldol condensation</td><td>Forming crossed products from two different carbonyl compounds</td><td>CH₃CHO + CH₃CH₂CHO → up to four products</td><td>Dilute alkali</td><td>Gives a mixture of four products when both have α-H (p.242)</td><td>242</td></tr>
+<tr data-type="Disproportionation"><td>Conc. NaOH (heat) on α-H-free aldehyde</td><td>Cannizzaro reaction</td><td>Converting aldehydes with no α-H into an alcohol and a carboxylate salt</td><td>2 ArCHO → ArCH₂OH + ArCOO⁻Na⁺</td><td>Concentrated alkali</td><td>Self oxidation–reduction (disproportionation) (p.242)</td><td>242</td></tr>
+<tr data-type="Electrophilic substitution"><td>Conc. H₂SO₄ / HNO₃ (ring substitution)</td><td>Electrophilic substitution on aromatic carbonyl compounds</td><td>Ring functionalisation of benzaldehyde and acetophenone</td><td>Carbonyl group acts as deactivating, meta-directing group</td><td>As stated</td><td>Aromatic aldehydes and ketones (p.243)</td><td>243</td></tr>
+<tr data-type="Oxidation"><td>Jones reagent (CrO₃ / K₂Cr₂O₇ in acid) or KMnO₄ (neutral, acidic or alkaline)</td><td>Oxidation of primary alcohols to carboxylic acids</td><td>Making carboxylic acids from primary alcohols</td><td>RCH₂OH → RCOOH</td><td>Acidic, neutral or alkaline medium</td><td>Named "Jones reagent" in NCERT (p.245)</td><td>245</td></tr>
+<tr data-type="Oxidation"><td>Hot KMnO₄ (acidic or alkaline) or chromic acid</td><td>Side-chain oxidation of alkylbenzenes</td><td>Making aromatic carboxylic acids from alkylbenzenes</td><td>C₆H₅–CH₂R → C₆H₅COOH (entire side chain oxidised)</td><td>Vigorous conditions</td><td>Primary and secondary side chains oxidised; tertiary not affected (p.246)</td><td>246</td></tr>
+<tr data-type="Preparation"><td>H₃O⁺ or OH⁻ (hydrolysis of nitriles, then amides)</td><td>Hydrolysis of nitriles</td><td>Making carboxylic acids (or amides under mild conditions)</td><td>RCN → RCONH₂ → RCOOH</td><td>Acid or base catalyst; mild conditions stop at amide</td><td>Route that adds one carbon (ascending series) (p.246–247)</td><td>246–247</td></tr>
+<tr data-type="Preparation"><td>Dry ice (CO₂) with RMgX, then H₃O⁺</td><td>Carboxylation of Grignard reagent</td><td>Making carboxylic acids from alkyl halides (adds one carbon)</td><td>RMgX + CO₂ → RCOOMgX → RCOOH</td><td>Dry conditions; then mineral acid</td><td>Ascending series (p.247)</td><td>247</td></tr>
+<tr data-type="Preparation"><td>H₂O (hydrolysis of acyl chlorides and anhydrides); aqueous base (acyl chlorides)</td><td>Hydrolysis</td><td>Making carboxylic acids from acyl halides and anhydrides</td><td>RCOCl + H₂O → RCOOH + HCl</td><td>Water; aqueous base gives carboxylate, then acidify</td><td>Acyl chlorides are hydrolysed more readily with base (p.247)</td><td>247</td></tr>
+<tr data-type="Preparation"><td>H₃O⁺ or OH⁻ (ester hydrolysis)</td><td>Hydrolysis of esters</td><td>Making carboxylic acids from esters</td><td>RCOOR′ → RCOOH + R′OH (acid); RCOO⁻ (base)</td><td>Acidic or basic hydrolysis</td><td>Basic hydrolysis gives carboxylate, acidified to acid (p.247)</td><td>247</td></tr>
+<tr data-type="Acidity"><td>Na, K, Al; NaOH; Na₂CO₃ / NaHCO₃</td><td>Acidity tests</td><td>Reaction with metals and alkalies; NaHCO₃ test detects –COOH</td><td>RCOOH + NaHCO₃ → RCOONa + CO₂↑ + H₂O</td><td>Aqueous</td><td>Carboxylic acids evolve CO₂ with carbonates, unlike phenols (p.249)</td><td>249</td></tr>
+<tr data-type="Esterification"><td>Alcohol / phenol with conc. H₂SO₄ or HCl gas (catalyst)</td><td>Fischer esterification (nucleophilic acyl substitution)</td><td>Making esters from carboxylic acids</td><td>RCOOH + R′OH → RCOOR′ + H₂O</td><td>Acid catalyst; water or ester removed as formed</td><td>Reversible; remove water (Ex. 8.18 iii) (p.252)</td><td>252</td></tr>
+<tr data-type="Esterification"><td>H₂SO₄ or P₂O₅ (heat)</td><td>Dehydration to anhydride</td><td>Making acid anhydrides</td><td>2 RCOOH → (RCO)₂O + H₂O</td><td>Heating with mineral acid or P₂O₅</td><td>Mineral acid catalyst (p.251)</td><td>251</td></tr>
+<tr data-type="Substitution (α-H)"><td>PCl₅, PCl₃ or SOCl₂</td><td>Substitution of –OH by Cl</td><td>Making acyl chlorides from carboxylic acids</td><td>RCOOH → RCOCl</td><td>As stated</td><td>SOCl₂ preferred: both by-products are gases (p.252)</td><td>252</td></tr>
+<tr data-type="Esterification"><td>NH₃ (then heat)</td><td>Amide formation</td><td>Making amides from carboxylic acids via ammonium salt</td><td>RCOOH + NH₃ → RCOONH₄ → RCONH₂ (on heating)</td><td>High temperature</td><td>Ammonium salt formed first (p.252)</td><td>252</td></tr>
+<tr data-type="Reduction"><td>LiAlH₄, or B₂H₆ (diborane) in ether</td><td>Reduction of –COOH to 1° alcohol</td><td>Converting carboxylic acids to primary alcohols</td><td>RCOOH → RCH₂OH</td><td>Ether solution (diborane); LiAlH₄</td><td>Diborane does not reduce ester, nitro or halo groups easily; NaBH₄ does not reduce –COOH (p.253)</td><td>253</td></tr>
+<tr data-type="Decarboxylation"><td>Soda lime (NaOH : CaO = 3 : 1), heat</td><td>Decarboxylation</td><td>Removing –COOH to give a hydrocarbon</td><td>RCOONa → RH + Na₂CO₃</td><td>Heating with soda lime</td><td>Named decarboxylation (p.253)</td><td>253</td></tr>
+<tr data-type="Decarboxylation"><td>Electrolysis of aqueous alkali metal salts of acids</td><td>Kolbe electrolysis</td><td>Making hydrocarbons with twice the alkyl carbon count</td><td>2 RCOO⁻ → R–R + 2CO₂ (at anode)</td><td>Aqueous solution; electrolysis</td><td>Named reaction (p.253)</td><td>253</td></tr>
+<tr data-type="Substitution (α-H)"><td>Cl₂ or Br₂ with small amount of red P</td><td>Hell–Volhard–Zelinsky reaction</td><td>Halogenation at α-position of carboxylic acid</td><td>RCH₂COOH → RCHXCOOH</td><td>Red phosphorus catalyst</td><td>Acids with α-H (p.253)</td><td>253</td></tr>
+<tr data-type="Electrophilic substitution"><td>Conc. HNO₃ / H₂SO₄ etc. (ring)</td><td>Electrophilic substitution of aromatic acids</td><td>Ring functionalisation of benzoic acid (meta product)</td><td>Carboxyl group is deactivating and meta-directing</td><td>As stated</td><td>Friedel–Crafts reaction does not occur on aromatic acids (AlCl₃ binds to –COOH) (p.254)</td><td>254</td></tr>
+</tbody></table></div>
+
+<h2 id="reactions">2. Chapterwise reaction table</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reactant</th><th>Reagent / conditions</th><th>Product</th><th>Reaction type</th><th>Reaction name</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Oxidation"><td>Hexan-1-ol</td><td>PCC</td><td>Hexanal</td><td>Oxidation</td><td>PCC oxidation (Ex. 8.1 i)</td><td>234</td></tr>
+<tr data-type="Oxidation"><td>Cyclohexanol</td><td>Anhyd. CrO₃</td><td>Cyclohexanone</td><td>Oxidation</td><td>Oxidation of 2° alcohol (Ex. 8.1 ii)</td><td>234</td></tr>
+<tr data-type="Oxidation"><td>p-Fluorotoluene</td><td>CrO₃ / (CH₃CO)₂O; then CrO₂Cl₂, H₂O</td><td>p-Fluorobenzaldehyde</td><td>Oxidation</td><td>Oxidation of methyl group (Ex. 8.1 iii)</td><td>234</td></tr>
+<tr data-type="Reduction"><td>CH₃CN (ethanenitrile)</td><td>DIBAL-H; then H₂O</td><td>Ethanal</td><td>Reduction</td><td>DIBAL-H reduction (Ex. 8.1 iv)</td><td>234</td></tr>
+<tr data-type="Oxidation"><td>Allyl alcohol</td><td>PCC</td><td>Propenal</td><td>Oxidation</td><td>PCC (Ex. 8.1 v)</td><td>234</td></tr>
+<tr data-type="Oxidation"><td>But-2-ene</td><td>O₃; H₂O / Zn dust</td><td>Ethanal</td><td>Ozonolysis</td><td>Ozonolysis (Ex. 8.1 vi)</td><td>234</td></tr>
+<tr data-type="Preparation"><td>C₆H₅COCl</td><td>H₂ / Pd–BaSO₄</td><td>C₆H₅CHO</td><td>Reduction</td><td>Rosenmund reduction</td><td>232</td></tr>
+<tr data-type="Reduction"><td>RCN</td><td>SnCl₂ / HCl; H₂O</td><td>RCHO</td><td>Reduction</td><td>Stephen reaction</td><td>232</td></tr>
+<tr data-type="Oxidation"><td>C₆H₅CH₃</td><td>(i) CrO₂Cl₂, CS₂; (ii) H₃O⁺</td><td>C₆H₅CHO</td><td>Oxidation</td><td>Etard reaction</td><td>232–233</td></tr>
+<tr data-type="Oxidation"><td>C₆H₅CH₃</td><td>CrO₃ / (CH₃CO)₂O, 273–283 K; then H₃O⁺</td><td>C₆H₅CHO</td><td>Oxidation</td><td>Benzylidene diacetate route</td><td>233</td></tr>
+<tr data-type="Preparation"><td>C₆H₅CH₃</td><td>Cl₂ / hν; then H₂O, 373 K</td><td>C₆H₅CHO (via benzal chloride)</td><td>Side chain halogenation, hydrolysis</td><td>Commercial benzaldehyde route</td><td>233</td></tr>
+<tr data-type="Preparation"><td>C₆H₆</td><td>CO + HCl; anhyd. AlCl₃ / CuCl</td><td>C₆H₅CHO</td><td>Formylation</td><td>Gattermann–Koch reaction</td><td>233</td></tr>
+<tr data-type="Preparation"><td>R′COCl</td><td>R₂Cd (from CdCl₂ + RMgX)</td><td>R′COR</td><td>Substitution</td><td>Ketone from acyl chloride</td><td>233</td></tr>
+<tr data-type="Preparation"><td>R′CN</td><td>(i) RMgX; (ii) H₃O⁺</td><td>R′COR</td><td>Addition–hydrolysis</td><td>Ketone from nitrile</td><td>234</td></tr>
+<tr data-type="Preparation"><td>C₆H₆ + RCOCl</td><td>Anhyd. AlCl₃</td><td>C₆H₅COR</td><td>Electrophilic substitution</td><td>Friedel–Crafts acylation</td><td>234</td></tr>
+<tr data-type="Nucleophilic addition"><td>Cyclohexanone</td><td>HCN (base)</td><td>Cyanohydrin</td><td>Nucleophilic addition</td><td>Cyanohydrin formation</td><td>236</td></tr>
+<tr data-type="Nucleophilic addition"><td>RCHO / R₂C=O</td><td>NaHSO₃</td><td>Bisulphite addition compound</td><td>Nucleophilic addition</td><td>Bisulphite addition</td><td>237</td></tr>
+<tr data-type="Nucleophilic addition"><td>RCHO</td><td>R′OH (1 equiv.) + dry HCl; then R′OH</td><td>Acetal RCH(OR′)₂</td><td>Nucleophilic addition</td><td>Acetal formation</td><td>237</td></tr>
+<tr data-type="Nucleophilic addition"><td>R₂C=O</td><td>HOCH₂CH₂OH + dry HCl</td><td>Cyclic ketal</td><td>Nucleophilic addition</td><td>Ketal formation</td><td>237–238</td></tr>
+<tr data-type="Nucleophilic addition"><td>R₂C=O</td><td>H₂N–Z (Table 8.2)</td><td>R₂C=N–Z</td><td>Addition–elimination</td><td>Imine, oxime, hydrazone, semicarbazone formation</td><td>238</td></tr>
+<tr data-type="Reduction"><td>R₂C=O</td><td>Zn–Hg / conc. HCl</td><td>R₂CH₂</td><td>Reduction</td><td>Clemmensen reduction</td><td>238</td></tr>
+<tr data-type="Reduction"><td>R₂C=O</td><td>NH₂NH₂; then KOH, ethylene glycol, heat</td><td>R₂CH₂</td><td>Reduction</td><td>Wolff–Kishner reduction</td><td>239</td></tr>
+<tr data-type="Oxidation"><td>RCHO</td><td>Tollens' reagent, warm</td><td>RCOO⁻ + Ag (mirror)</td><td>Oxidation</td><td>Tollens' test</td><td>239</td></tr>
+<tr data-type="Oxidation"><td>RCHO (aliphatic)</td><td>Fehling's reagent, heat</td><td>RCOO⁻ + Cu₂O (red ppt)</td><td>Oxidation</td><td>Fehling's test</td><td>239</td></tr>
+<tr data-type="Oxidation"><td>R–CO–CH₃</td><td>NaOI (I₂ / NaOH)</td><td>RCOO⁻ + CHI₃↓</td><td>Haloform reaction</td><td>Iodoform test</td><td>240</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅CHO</td><td>HNO₃ / H₂SO₄, 273–283 K</td><td>m-Nitrobenzaldehyde</td><td>Electrophilic substitution</td><td>Nitration (meta-directing CHO)</td><td>243</td></tr>
+<tr data-type="Condensation"><td>2 CH₃CHO</td><td>Dil. NaOH; then heat</td><td>CH₃CH=CHCHO (but-2-enal)</td><td>Condensation</td><td>Aldol condensation</td><td>241</td></tr>
+<tr data-type="Condensation"><td>2 CH₃COCH₃</td><td>Ba(OH)₂; then heat</td><td>(CH₃)₂C=CHCOCH₃ (mesityl oxide)</td><td>Condensation</td><td>Aldol condensation of ketone</td><td>241</td></tr>
+<tr data-type="Disproportionation"><td>2 ArCHO (no α-H)</td><td>Conc. NaOH, heat</td><td>ArCH₂OH + ArCOONa</td><td>Disproportionation</td><td>Cannizzaro reaction</td><td>242</td></tr>
+<tr data-type="Oxidation"><td>RCH₂OH</td><td>Jones reagent or KMnO₄</td><td>RCOOH</td><td>Oxidation</td><td>Oxidation to carboxylic acid</td><td>245</td></tr>
+<tr data-type="Oxidation"><td>C₆H₅CH₂R</td><td>Hot KMnO₄ or chromic acid</td><td>C₆H₅COOH</td><td>Oxidation</td><td>Side chain oxidation</td><td>246</td></tr>
+<tr data-type="Preparation"><td>RCN</td><td>H₃O⁺ / OH⁻</td><td>RCOOH via RCONH₂</td><td>Hydrolysis</td><td>Nitrile hydrolysis</td><td>246</td></tr>
+<tr data-type="Preparation"><td>RMgX</td><td>(i) CO₂; (ii) H₃O⁺</td><td>RCOOH</td><td>Carboxylation</td><td>Grignard + CO₂</td><td>247</td></tr>
+<tr data-type="Esterification"><td>RCOOH + R′OH</td><td>Conc. H₂SO₄ (cat.)</td><td>RCOOR′ + H₂O</td><td>Esterification</td><td>Fischer esterification</td><td>252</td></tr>
+<tr data-type="Substitution (α-H)"><td>RCOOH</td><td>SOCl₂ (or PCl₅, PCl₃)</td><td>RCOCl</td><td>Substitution</td><td>Acyl chloride formation</td><td>252</td></tr>
+<tr data-type="Reduction"><td>RCOOH</td><td>LiAlH₄ or B₂H₆ (ether)</td><td>RCH₂OH</td><td>Reduction</td><td>Reduction of acid</td><td>253</td></tr>
+<tr data-type="Decarboxylation"><td>RCOONa</td><td>Soda lime, heat</td><td>RH + Na₂CO₃</td><td>Decarboxylation</td><td>Decarboxylation</td><td>253</td></tr>
+<tr data-type="Decarboxylation"><td>RCOO⁻ Na⁺ (aq)</td><td>Electrolysis</td><td>R–R</td><td>Decarboxylative coupling</td><td>Kolbe electrolysis</td><td>253</td></tr>
+<tr data-type="Substitution (α-H)"><td>RCH₂COOH</td><td>Cl₂ or Br₂ / red P</td><td>RCHXCOOH</td><td>α-Halogenation</td><td>Hell–Volhard–Zelinsky</td><td>253</td></tr>
+</tbody></table></div>
+
+<h3>Intext and exercise conversions (answers from key or NCERT examples)</h3>
+<table>
+<thead><tr><th>Conversion</th><th>Route</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Butan-1-ol → butanoic acid</td><td>Oxidation with acidified KMnO₄ or Jones reagent (Example 8.5 i; route shown in figure)</td><td>Example 8.5 (p.247)</td></tr>
+<tr><td>Benzyl alcohol → phenylethanoic acid</td><td>Benzyl chloride route via cyanide then hydrolysis (figure)</td><td>Example 8.5 (p.247)</td></tr>
+<tr><td>Cyclohexene → hexane-1,6-dioic acid</td><td>Ozonolysis then oxidation (figure)</td><td>Example 8.5 (p.247)</td></tr>
+<tr><td>Ethylbenzene, acetophenone, bromobenzene, styrene → benzoic acid</td><td>Side chain oxidation (ethylbenzene, styrene), haloform (acetophenone), Grignard then CO₂ (bromobenzene)</td><td>Intext 8.7 (p.248). Routes are standard; check printed figure</td></tr>
+<tr><td>Ethanal → butane-1,3-diol, but-2-enal, but-2-enoic acid</td><td>Aldol, then reduction; aldol then dehydration; then oxidation</td><td>Exercise 8.8 (p.256). Standard routes, not in answer key</td></tr>
+</tbody></table>
+
+<h2 id="named">3. Named reactions (Unit 8)</h2>
+<details open><summary>Rosenmund reduction <span class="tag">p.232</span></summary>
+<p><strong>Equation:</strong> <span class="eq">RCOCl + H₂ → RCHO + HCl (Pd–BaSO₄)</span></p>
+<p><strong>Key point (NCERT):</strong> the catalyst is Pd on BaSO₄; reduction stops at the aldehyde stage.</p>
+<p><span class="tag">Additional JEE</span> The explanation that BaSO₄ poisons the catalyst so that over-reduction to alcohol is avoided is standard JEE knowledge and is not written out in NCERT.</p></details>
+
+<details open><summary>Stephen reaction <span class="tag">p.232</span></summary>
+<p><strong>Equation:</strong> <span class="eq">RCN + SnCl₂ + HCl → RCH=NH·HCl → RCHO (H₂O)</span></p></details>
+
+<details open><summary>Etard reaction <span class="tag">p.232–233</span></summary>
+<p><strong>Equation:</strong> <span class="eq">C₆H₅CH₃ + CrO₂Cl₂ → chromium complex; H₃O⁺ → C₆H₅CHO</span></p>
+<p><strong>Key point:</strong> methyl group converted to an intermediate that resists further oxidation.</p></details>
+
+<details open><summary>Gattermann–Koch reaction <span class="tag">p.233</span></summary>
+<p><strong>Equation:</strong> <span class="eq">C₆H₆ + CO + HCl → C₆H₅CHO (anhyd. AlCl₃ or CuCl)</span></p></details>
+
+<details open><summary>Friedel–Crafts acylation <span class="tag">p.234</span></summary>
+<p><strong>Equation:</strong> <span class="eq">C₆H₆ + RCOCl → C₆H₅COR + HCl (anhyd. AlCl₃)</span></p>
+<p><strong>Limitation:</strong> aromatic carboxylic acids do not undergo Friedel–Crafts (AlCl₃ bonds to COOH; p.254).</p></details>
+
+<details open><summary>Cyanohydrin formation <span class="tag">p.236</span></summary>
+<p><strong>Key point:</strong> base-catalysed addition of CN⁻ to C=O; pure HCN reacts too slowly.</p></details>
+
+<details open><summary>Aldol and cross aldol condensation <span class="tag">p.241–242</span></summary>
+<p><strong>Equation:</strong> <span class="eq">2 CH₃CHO → CH₃CH(OH)CH₂CHO (dil. NaOH) → CH₃CH=CHCHO + H₂O (heat)</span></p>
+<p><strong>Requirement:</strong> at least one α-hydrogen (acidic due to C=O electron withdrawal and conjugate base resonance).</p>
+<p><strong>Cross aldol:</strong> when both partners have α-H, four products form (p.242).</p></details>
+
+<details open><summary>Cannizzaro reaction <span class="tag">p.242</span></summary>
+<p><strong>Equation:</strong> <span class="eq">2 ArCHO + conc. NaOH → ArCH₂OH + ArCOO⁻Na⁺</span></p>
+<p><strong>Requirement:</strong> no α-H (cannot form enolate).</p>
+<p><strong>Textbook example:</strong> benzaldehyde gives benzyl alcohol and sodium benzoate.</p></details>
+
+<details open><summary>Clemmensen and Wolff–Kishner reductions <span class="tag">p.238–239</span></summary>
+<table>
+<thead><tr><th>Feature</th><th>Clemmensen</th><th>Wolff–Kishner</th></tr></thead>
+<tbody>
+<tr><td>Reagents</td><td>Zn–Hg, conc. HCl</td><td>NH₂NH₂, then KOH or NaOH in ethylene glycol</td></tr>
+<tr><td>Medium</td><td>Acidic</td><td>Basic, high temperature</td></tr>
+<tr><td>Product</td><td>R₂CH₂</td><td>R₂CH₂</td></tr>
+</tbody></table></details>
+
+<details open><summary>Haloform (iodoform) reaction <span class="tag">p.240</span></summary>
+<p><strong>Equation:</strong> <span class="eq">R–CO–CH₃ + 3 NaOI → R–COONa + CHI₃↓ + 2 NaOH</span></p>
+<p><strong>Use:</strong> detects CH₃CO– and CH₃CH(OH)– groups. Yellow CHI₃ precipitate.</p></details>
+
+<details open><summary>Hell–Volhard–Zelinsky reaction <span class="tag">p.253</span></summary>
+<p><strong>Reagents:</strong> Cl₂ or Br₂ with small amount of red phosphorus.</p>
+<p><strong>Product:</strong> α-halocarboxylic acid.</p></details>
+
+<details open><summary>Kolbe electrolysis and decarboxylation <span class="tag">p.253</span></summary>
+<p><strong>Decarboxylation:</strong> <span class="eq">RCOONa + NaOH/CaO (soda lime, heat) → RH + Na₂CO₃</span></p>
+<p><strong>Kolbe electrolysis:</strong> electrolysis of aqueous alkali metal salts gives R–R (double the alkyl carbon count).</p></details>
+
+<h2 id="compare">4. Comparisons</h2>
+<details open><summary>Aldehydes vs ketones: reactivity towards nucleophiles <span class="tag">p.236</span></summary>
+<table>
+<thead><tr><th>Factor</th><th>Aldehyde</th><th>Ketone</th></tr></thead>
+<tbody>
+<tr><td>Steric</td><td>One substituent (less hindered)</td><td>Two substituents (more hindered)</td></tr>
+<tr><td>Electronic</td><td>More electrophilic (one alkyl group donates)</td><td>Less electrophilic (two alkyl groups donate)</td></tr>
+<tr><td>Result</td><td>More reactive</td><td>Less reactive</td></tr>
+</tbody></table>
+<p>Benzaldehyde is less reactive than propanal because the ring donates electrons by resonance, reducing C=O polarity (Example 8.3, p.236).</p></details>
+
+<details open><summary>Tests distinguishing aldehydes and ketones <span class="tag">p.239–240</span></summary>
+<table>
+<thead><tr><th>Test</th><th>Aldehyde</th><th>Ketone</th></tr></thead>
+<tbody>
+<tr><td>Tollens' (ammoniacal AgNO₃)</td><td>Silver mirror</td><td>No reaction</td></tr>
+<tr><td>Fehling's (CuSO₄ / tartrate)</td><td>Red-brown ppt (aliphatic only; aromatic no)</td><td>No reaction</td></tr>
+<tr><td>Iodoform (I₂ / NaOH)</td><td>Only CH₃CHO gives CHI₃</td><td>Methyl ketones give CHI₃</td></tr>
+<tr><td>2,4-DNP</td><td>Orange-red ppt</td><td>Orange-red ppt</td></tr>
+</tbody></table>
+<p><span class="flag">Flag</span> The iodoform row for aldehydes follows from NCERT's statement that CH₃CO or CH₃CH(OH) groups respond; the CHI₃ result for acetaldehyde is a standard extension (Additional JEE).</p></details>
+
+<details open><summary>Acidity of aliphatic acids and phenols (pKa) <span class="tag">p.249–251</span></summary>
+<table>
+<thead><tr><th>Compound</th><th>pKa</th></tr></thead>
+<tbody>
+<tr><td>HCl</td><td>–7.0</td></tr>
+<tr><td>Trifluoroacetic acid</td><td>0.23</td></tr>
+<tr><td>Benzoic acid</td><td>4.19</td></tr>
+<tr><td>Acetic acid</td><td>4.76</td></tr>
+<tr><td>Phenol</td><td>10</td></tr>
+<tr><td>Ethanol</td><td>~16</td></tr>
+<tr><td>4-Methoxybenzoic acid</td><td>4.46</td></tr>
+<tr><td>4-Nitrobenzoic acid</td><td>3.41</td></tr>
+</tbody></table>
+<p>Carboxylic acids are more acidic than phenols because the carboxylate anion has two equivalent resonance structures with charge on oxygen, while phenoxide has non-equivalent structures with charge on carbon (p.250). Acid strength order given by NCERT: CF₃COOH &gt; CCl₃COOH &gt; ... &gt; CH₃CH₂COOH (p.251).</p></details>
+
+<details open><summary>Reagents for alcohol → carbonyl vs carboxylic acid <span class="tag">p.245</span></summary>
+<table>
+<thead><tr><th>Starting alcohol</th><th>Reagent</th><th>Product</th></tr></thead>
+<tbody>
+<tr><td>1°</td><td>PCC or anhydrous CrO₃</td><td>Aldehyde</td></tr>
+<tr><td>1°</td><td>KMnO₄ or Jones reagent</td><td>Carboxylic acid</td></tr>
+<tr><td>2°</td><td>CrO₃</td><td>Ketone</td></tr>
+<tr><td>3°</td><td>—</td><td>No oxidation under mild conditions</td></tr>
+</tbody></table></details>
+
+<details open><summary>Reducing agents for carbonyl compounds <span class="tag">p.238, 253</span></summary>
+<table>
+<thead><tr><th>Reagent</th><th>Aldehyde / ketone</th><th>Carboxylic acid</th><th>Ester</th></tr></thead>
+<tbody>
+<tr><td>NaBH₄</td><td>Alcohol</td><td>No reduction</td><td>Not stated in NCERT</td></tr>
+<tr><td>LiAlH₄</td><td>Alcohol</td><td>1° alcohol</td><td>Not stated in NCERT</td></tr>
+<tr><td>B₂H₆ (diborane)</td><td>Not stated in NCERT</td><td>1° alcohol (selective)</td><td>Not reduced easily</td></tr>
+<tr><td>DIBAL-H</td><td>Imine / aldehyde (partial)</td><td>Not stated</td><td>Aldehyde</td></tr>
+</tbody></table></details>
+
+<h2 id="exceptions">5. Exceptions and special cases</h2>
+<ul>
+<li>Formaldehyde is a gas at room temperature; methanal, ethanal and propanone are miscible with water (p.235).</li>
+<li>Aldehydes and ketones have higher boiling points than hydrocarbons and ethers, but lower than alcohols (no H-bond between carbonyl molecules) (p.235).</li>
+<li>Aldehydes with α-H undergo aldol; aldehydes with no α-H undergo Cannizzaro (p.241–242).</li>
+<li>Aromatic aldehydes do not respond to Fehling's test (p.239).</li>
+<li>Ketones are oxidised only under vigorous conditions and cleave C–C bonds (p.239).</li>
+<li>Aromatic carboxylic acids do not undergo Friedel–Crafts reactions (p.254).</li>
+<li>Diborane reduces –COOH but does not easily reduce esters, nitro or halo groups (p.253).</li>
+<li>Carboxylic acids are more acidic than phenols and alcohols, but benzoic acid is nearly insoluble in cold water (p.249–250).</li>
+<li>Tertiary alkyl groups are not oxidised in side-chain oxidation (p.246).</li>
+<li>Cyclohexanone forms cyanohydrin in good yield; 2,2,6-trimethylcyclohexanone does not (Ex. 8.18 i).</li>
+</ul>
+
+<h2 id="flags">6. Flags and open items</h2>
+<div class="note">
+<p><span class="flag">Flag 1</span> <strong>Example 8.4 (p.240):</strong> the structures of compounds A and B and their reaction equations are figure-based. This handbook follows the text: A is acetophenone (methyl ketone, responds to iodoform, no reaction with Tollens' or Fehling's) and B is benzoic acid. Verify the printed figure.</p>
+<p><span class="flag">Flag 2</span> <strong>Example 8.5 (p.247–248):</strong> all six synthesis routes are figures. Routes listed in Section 2 are standard routes. Verify against the printed page.</p>
+<p><span class="flag">Flag 3</span> <strong>Intext 8.2, 8.5, 8.7 and Exercises 8.6, 8.17:</strong> products and structures are figure-based and are not transcribed. Answers for intext 8.3, 8.4, 8.6 and exercises 8.2, 8.4, 8.7, 8.10, 8.11, 8.12 and 8.19 are in the answer key (lech2an).</p>
+<p><span class="flag">Flag 4</span> <strong>Intext 8.8 (acid strength):</strong> the answers in this handbook are derived from NCERT's rule (EWG closer to COOH increases acidity). They are not from the answer key.</p>
+<p><span class="flag">Flag 5</span> <strong>Example 8.1 reagents:</strong> the solution text in NCERT gives reagents for six conversions. Some listed reagents are shown in figure form. Check the printed page before using.</p>
+<p><span class="flag">Flag 6</span> <strong>Exercise 8.7 answer (key):</strong> the key lists the classification of compounds (aldol, Cannizzaro, neither) only. Structures of products are not in the key.</p>
+<p><span class="flag">Flag 7</span> <strong>Exercise 8.10 (key):</strong> the key answer is 2-ethylbenzaldehyde. This is consistent with the clues: C₉H₁₀O, 2,4-DNP positive, Tollens' positive, no α-H (so Cannizzaro is possible), and oxidation to 1,2-benzenedicarboxylic acid.</p>
+</div>
+
+</main>
+<footer>Built from NCERT Chemistry Part II, Class XII, Unit 8 (2026-27 reprint). Verify final details against the printed textbook.</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q');
+  var t=document.getElementById('type');
+  function apply(){
+    var term=q.value.trim().toLowerCase();
+    var type=t.value;
+    document.querySelectorAll('table.filterable tbody tr').forEach(function(r){
+      var okText=!term||r.textContent.toLowerCase().indexOf(term)>-1;
+      var okType=!type||r.getAttribute('data-type')===type;
+      r.classList.toggle('hidden',!(okText&&okType));
+    });
+    document.querySelectorAll('details').forEach(function(d){
+      if(term){ d.open = d.textContent.toLowerCase().indexOf(term)>-1; }
+    });
+  }
+  q.addEventListener('input',apply);
+  t.addEventListener('change',apply);
+})();
+</script>
+</body>
+</html>

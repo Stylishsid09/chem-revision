@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reaction and Reagent Handbook: Class XII Unit 6 Haloalkanes and Haloarenes</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b72;--line:#dcd8cf;--accent:#8a2b6b;--card:#ffffff;--hl:#fff3b0;}
+@media (prefers-color-scheme: dark){
+ :root:not([data-theme="light"]){--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);padding:12px 16px;z-index:5}
+h1{font-size:1.25rem;margin:0 0 8px}
+h2{font-size:1.15rem;color:var(--accent);margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+h3{font-size:1rem;margin:20px 0 6px}
+nav a{margin-right:12px;font-size:.9rem;color:var(--accent);text-decoration:none}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);min-width:0}
+input{flex:1 1 220px}
+main{max-width:1100px;margin:0 auto;padding:16px}
+.note{background:var(--card);border-left:4px solid var(--accent);padding:10px 14px;border-radius:6px;margin:12px 0;font-size:.92rem}
+.flag{background:var(--hl);padding:1px 5px;border-radius:4px;font-size:.8rem}
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:.9rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:600}
+.wrap{overflow-x:auto}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem;white-space:pre-wrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.hidden{display:none}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:10px;padding:0 6px;margin-left:4px;color:var(--muted)}
+footer{color:var(--muted);font-size:.8rem;padding:24px 16px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>Organic Reaction and Reagent Handbook: Class XII, Unit 6 Haloalkanes and Haloarenes</h1>
+  <nav><a href="../index.html">&larr; Home</a><a href="#reagents">Reagents</a><a href="#reactions">Reaction table</a><a href="#named">Named reactions</a><a href="#classification">Classification</a><a href="#compare">Comparisons</a><a href="#exceptions">Exceptions</a><a href="#flags">Flags</a></nav>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search reagent, reaction, name or page (e.g. Finkelstein, SN2, p.182)">
+    <select id="type">
+      <option value="">All reaction types</option>
+      <option>Substitution</option><option>Elimination</option><option>Organometallic</option><option>Electrophilic substitution</option><option>Addition</option><option>Free radical</option><option>Halogen exchange</option><option>Coupling / Wurtz</option><option>Replacement of N₂⁺</option><option>Preparation</option>
+    </select>
+  </div>
+</header>
+<main>
+
+<div class="note">
+<strong>Source and scope.</strong> NCERT Chemistry Part II, Class XII, Unit 6 (pp. 159–192, printed page numbers). Figure-only reactions were checked against rendered page images (pp. 166, 184, 185, 186). Items tagged <span class="flag">Additional JEE</span> are not stated in NCERT. Items tagged <span class="flag">Flag</span> need checking against the printed book.
+</div>
+
+<h2 id="reagents">1. Reagent database</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reagent</th><th>Reaction type</th><th>Reacts with / where used</th><th>Transformation and products</th><th>Conditions</th><th>Special observations</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Preparation"><td>Conc. HCl / HBr (48%) / HI</td><td>Substitution of –OH by halogen</td><td>Alcohols</td><td>R–OH → R–X + H₂O</td><td>Primary and secondary alcohols with HCl need ZnCl₂. Tertiary alcohols react by shaking with conc. HCl at room temperature. HBr (48%) by constant boiling</td><td>Order of reactivity of alcohols: 3° &gt; 2° &gt; 1°. Not applicable to phenols (C–O bond too strong)</td><td>164</td></tr>
+<tr data-type="Preparation"><td>SOCl₂</td><td>Substitution of –OH by Cl</td><td>Alcohols</td><td>R–OH → R–Cl + SO₂↑ + HCl↑</td><td>Thionyl chloride preferred</td><td>Both by-products are gases, so the alkyl chloride is obtained pure</td><td>164</td></tr>
+<tr data-type="Preparation"><td>PCl₃ / PCl₅ / PBr₃ / PI₃ (PBr₃ and PI₃ generated in situ from red P + Br₂ or I₂)</td><td>Substitution of –OH by halogen</td><td>Alcohols</td><td>R–OH → R–X</td><td>Phosphorus halides</td><td>Named as "phosphorus halides" in NCERT; PBr₃/PI₃ made in situ</td><td>164</td></tr>
+<tr data-type="Preparation"><td>NaI / KI with 95% H₃PO₄</td><td>Substitution</td><td>Alcohols</td><td>R–OH → R–I</td><td>Heating in 95% orthophosphoric acid</td><td>H₂SO₄ must NOT be used with KI (see Section 4)</td><td>164, 192</td></tr>
+<tr data-type="Free radical"><td>Cl₂ or Br₂ with light / heat (UV)</td><td>Free radical halogenation</td><td>Alkanes</td><td>Mixture of mono-, di-, polyhaloalkanes</td><td>Light or heat</td><td>Complex mixture; low yield of any one compound (Example 6.3)</td><td>164–165</td></tr>
+<tr data-type="Addition"><td>HCl, HBr, HI</td><td>Electrophilic addition</td><td>Alkenes</td><td>C=C → alkyl halide</td><td>Room conditions</td><td>Markovnikov product predominates (Propene example)</td><td>165</td></tr>
+<tr data-type="Addition"><td>Br₂ in CCl₄</td><td>Electrophilic addition (test)</td><td>Alkenes</td><td>C=C → vic-dibromide (colourless)</td><td>CCl₄ solvent</td><td>Discharge of reddish-brown Br₂ colour detects C=C</td><td>165</td></tr>
+<tr data-type="Halogen exchange"><td>NaI in dry acetone</td><td>Finkelstein reaction</td><td>Alkyl chlorides / bromides</td><td>R–Cl or R–Br → R–I</td><td>Dry acetone</td><td>NaCl / NaBr precipitates, driving the reaction forward (Le Chatelier)</td><td>165</td></tr>
+<tr data-type="Halogen exchange"><td>AgF, Hg₂F₂, CoF₂ or SbF₃</td><td>Swarts reaction</td><td>Alkyl chlorides / bromides</td><td>R–Cl or R–Br → R–F</td><td>Heating</td><td>Alkyl fluorides prepared this way (Freon 12 from CCl₄ by Swarts reaction, p.188)</td><td>165–166, 188</td></tr>
+<tr data-type="Electrophilic substitution"><td>Cl₂ or Br₂ with Fe or FeCl₃ / anhyd. FeCl₃ (Lewis acid)</td><td>Electrophilic halogenation</td><td>Arenes → haloarenes</td><td>C₆H₆ → C₆H₅X (o- and p- mixture)</td><td>Dark, Lewis acid catalyst</td><td>o- and p- separable by melting point difference. Fluoroarenes not prepared this way</td><td>166, 184</td></tr>
+<tr data-type="Electrophilic substitution"><td>I₂ with HNO₃ or HIO₄</td><td>Electrophilic iodination</td><td>Arenes</td><td>C₆H₆ → C₆H₅I</td><td>Oxidising agent required</td><td>Reaction with iodine is reversible; oxidant removes HI</td><td>166</td></tr>
+<tr data-type="Replacement of N₂⁺"><td>NaNO₂ + HX (cold, 273–278 K) then CuCl₂ or CuBr₂</td><td>Sandmeyer reaction (haloarene preparation)</td><td>Primary aromatic amines</td><td>ArNH₂ → ArN₂⁺X⁻ → ArX</td><td>Cold aqueous mineral acid for diazotisation</td><td>Replacement by –I needs no Cu(I): shake with KI</td><td>166</td></tr>
+<tr data-type="Replacement of N₂⁺"><td>KI (on diazonium salt)</td><td>Iodide substitution</td><td>Diazonium salts</td><td>ArN₂⁺X⁻ → ArI + N₂</td><td>Shaking, no Cu catalyst</td><td>Aryl iodide route</td><td>166</td></tr>
+<tr data-type="Substitution"><td>Aq. NaOH</td><td>Nucleophilic substitution</td><td>Alkyl halides → alcohols (aq. KOH)</td><td>R–X → ROH</td><td>Aqueous KOH</td><td>Contrast with alcoholic KOH (elimination)</td><td>170, 190</td></tr>
+<tr data-type="Elimination"><td>Alcoholic KOH</td><td>β-elimination (dehydrohalogenation)</td><td>Haloalkanes with β-H</td><td>Alkene formed</td><td>Heating with alcoholic KOH</td><td>Zaitsev product predominates</td><td>180</td></tr>
+<tr data-type="Substitution"><td>NaOH (aqueous), 623 K, 300 atm</td><td>Nucleophilic substitution on arene</td><td>Chlorobenzene</td><td>C₆H₅Cl → C₆H₅OH (phenol)</td><td>Harsh conditions</td><td>Haloarene is unreactive; NO₂ at o/p increases reactivity</td><td>182</td></tr>
+<tr data-type="Substitution"><td>NaCN / KCN</td><td>Nucleophilic substitution</td><td>Haloalkanes</td><td>RX → RCN (main)</td><td>KCN is largely ionic</td><td>Ambident nucleophile: attack via C</td><td>170, 171</td></tr>
+<tr data-type="Substitution"><td>AgCN</td><td>Nucleophilic substitution</td><td>Haloalkanes</td><td>RX → RNC (isocyanide, main)</td><td>AgCN is largely covalent</td><td>Attack via N (Example 6.5)</td><td>170–171</td></tr>
+<tr data-type="Substitution"><td>KNO₂ / AgNO₂</td><td>Nucleophilic substitution</td><td>Haloalkanes</td><td>KNO₂ → R–O–N=O (alkyl nitrite); AgNO₂ → R–NO₂ (nitroalkane)</td><td>—</td><td>Ambident nucleophile nitrite</td><td>170</td></tr>
+<tr data-type="Substitution"><td>NaOR′ / R′O⁻</td><td>Williamson-type substitution</td><td>Haloalkanes</td><td>R–X → R–O–R′ (ether)</td><td>—</td><td>Listed in Table 6.4</td><td>170</td></tr>
+<tr data-type="Substitution"><td>NH₃ / R′NH₂ / R′R″NH</td><td>Nucleophilic substitution</td><td>Haloalkanes</td><td>1°, 2°, 3° amines</td><td>—</td><td>Listed in Table 6.4</td><td>170</td></tr>
+<tr data-type="Substitution"><td>R′COOAg</td><td>Nucleophilic substitution</td><td>Haloalkanes</td><td>R′COOR (ester)</td><td>—</td><td>Listed in Table 6.4</td><td>170</td></tr>
+<tr data-type="Substitution"><td>LiAlH₄</td><td>Reduction (hydride)</td><td>Haloalkanes</td><td>RX → RH (hydrocarbon)</td><td>—</td><td>Hydride as nucleophile (Table 6.4)</td><td>170</td></tr>
+<tr data-type="Organometallic"><td>Mg in dry ether</td><td>Grignard reagent formation</td><td>Haloalkanes (R–X)</td><td>RX → RMgX</td><td>Dry ether; moisture must be excluded</td><td>Grignard reagents react with any source of proton (water, alcohols, amines) to give hydrocarbons</td><td>180–181</td></tr>
+<tr data-type="Coupling / Wurtz"><td>Na in dry ether</td><td>Wurtz reaction</td><td>Alkyl halides</td><td>2 RX → R–R (double the carbon number)</td><td>Dry ether</td><td>Named reaction (p.181)</td><td>181</td></tr>
+<tr data-type="Coupling / Wurtz"><td>Na in dry ether (alkyl + aryl halide)</td><td>Wurtz–Fittig reaction</td><td>Alkyl halide + aryl halide</td><td>Alkylarene</td><td>Dry ether</td><td>Named reaction (p.186)</td><td>186</td></tr>
+<tr data-type="Coupling / Wurtz"><td>Na in dry ether (aryl halide)</td><td>Fittig reaction</td><td>Aryl halides</td><td>2 ArX → biphenyl (diphenyl)</td><td>Dry ether</td><td>Named reaction (p.186)</td><td>186</td></tr>
+<tr data-type="Electrophilic substitution"><td>CH₃Cl / AlCl₃ (Friedel–Crafts)</td><td>Friedel–Crafts alkylation</td><td>Chlorobenzene</td><td>1-chloro-2-methylbenzene (minor), 1-chloro-4-methylbenzene (major)</td><td>Anhydrous AlCl₃</td><td>Textbook figure p.185</td><td>185</td></tr>
+<tr data-type="Electrophilic substitution"><td>CH₃COCl / AlCl₃ (Friedel–Crafts)</td><td>Friedel–Crafts acylation</td><td>Chlorobenzene</td><td>2-chloroacetophenone (minor), 4-chloroacetophenone (major)</td><td>Anhydrous AlCl₃</td><td>Textbook figure p.185</td><td>185</td></tr>
+<tr data-type="Electrophilic substitution"><td>Conc. HNO₃ / conc. H₂SO₄</td><td>Nitration</td><td>Chlorobenzene</td><td>1-chloro-4-nitrobenzene (major), 1-chloro-2-nitrobenzene (minor)</td><td>Mixed acid</td><td>Textbook figure p.184</td><td>184</td></tr>
+<tr data-type="Electrophilic substitution"><td>Conc. H₂SO₄ and heat</td><td>Sulphonation</td><td>Chlorobenzene</td><td>4-chlorobenzenesulfonic acid (major), 2-isomer (minor)</td><td>Heating</td><td>Textbook figure p.184</td><td>184</td></tr>
+<tr data-type="Free radical"><td>Br₂ with heat or UV light</td><td>Free radical substitution</td><td>Side-chain of alkylbenzene; alkanes</td><td>Side-chain bromination (Intext 6.5 scheme)</td><td>Heat or UV</td><td>Textbook figure p.167 (answer not in extracted text; see Flags)</td><td>167</td></tr>
+</tbody></table></div>
+
+<h2 id="reactions">2. Chapterwise reaction table</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reactant</th><th>Reagent / conditions</th><th>Product</th><th>Reaction type</th><th>Reaction name</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Preparation"><td>R–OH (1° / 2°)</td><td>HCl, ZnCl₂ catalyst</td><td>R–Cl</td><td>Substitution</td><td>Alcohol → alkyl halide</td><td>164</td></tr>
+<tr data-type="Preparation"><td>R–OH (3°)</td><td>Conc. HCl, room temperature</td><td>R–Cl</td><td>Substitution</td><td>Alcohol → alkyl halide</td><td>164</td></tr>
+<tr data-type="Preparation"><td>R–OH</td><td>SOCl₂</td><td>R–Cl + SO₂ + HCl</td><td>Substitution</td><td>Thionyl chloride method</td><td>164</td></tr>
+<tr data-type="Preparation"><td>R–OH</td><td>KI, 95% H₃PO₄, heat</td><td>R–I</td><td>Substitution</td><td>Iodide preparation</td><td>164</td></tr>
+<tr data-type="Halogen exchange"><td>R–Cl / R–Br</td><td>NaI, dry acetone</td><td>R–I + NaCl/NaBr↓</td><td>Halogen exchange</td><td>Finkelstein reaction</td><td>165</td></tr>
+<tr data-type="Halogen exchange"><td>R–Cl / R–Br</td><td>AgF, Hg₂F₂, CoF₂ or SbF₃, heat</td><td>R–F</td><td>Halogen exchange</td><td>Swarts reaction</td><td>165</td></tr>
+<tr data-type="Free radical"><td>CH₃CH₂CH₂CH₃ (type alkane)</td><td>Cl₂ / hv</td><td>Mixture of monochloroalkanes</td><td>Free radical substitution</td><td>Free radical halogenation</td><td>164–165</td></tr>
+<tr data-type="Addition"><td>CH₃CH=CH₂</td><td>HCl / HBr / HI</td><td>2-halopropane (major, Markovnikov)</td><td>Electrophilic addition</td><td>Hydrohalogenation</td><td>165</td></tr>
+<tr data-type="Addition"><td>Alkene</td><td>Br₂ in CCl₄</td><td>vic-dibromide (colourless)</td><td>Electrophilic addition</td><td>Test for C=C</td><td>165</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₆</td><td>Cl₂ / Fe or FeCl₃ (dark)</td><td>C₆H₅Cl (o- and p-)</td><td>Electrophilic substitution</td><td>Halogenation of arenes</td><td>166</td></tr>
+<tr data-type="Replacement of N₂⁺"><td>C₆H₅N₂⁺Cl⁻</td><td>CuCl (Cu₂Cl₂)</td><td>C₆H₅Cl + N₂</td><td>Replacement of N₂⁺</td><td>Sandmeyer reaction</td><td>166</td></tr>
+<tr data-type="Replacement of N₂⁺"><td>C₆H₅N₂⁺Cl⁻</td><td>CuBr (Cu₂Br₂)</td><td>C₆H₅Br + N₂</td><td>Replacement of N₂⁺</td><td>Sandmeyer reaction</td><td>166</td></tr>
+<tr data-type="Replacement of N₂⁺"><td>C₆H₅N₂⁺Cl⁻</td><td>KI</td><td>C₆H₅I + KCl + N₂</td><td>Replacement of N₂⁺</td><td>Iodide substitution</td><td>166</td></tr>
+<tr data-type="Substitution"><td>R–X (alkyl halide)</td><td>Aq. KOH</td><td>ROH</td><td>SN1 / SN2</td><td>Hydrolysis</td><td>170, 190</td></tr>
+<tr data-type="Substitution"><td>CH₃Cl</td><td>OH⁻ (SN2 example)</td><td>CH₃OH</td><td>SN2</td><td>Bimolecular nucleophilic substitution</td><td>171–172</td></tr>
+<tr data-type="Substitution"><td>(CH₃)₃C–Br</td><td>OH⁻ in polar protic solvent</td><td>(CH₃)₃C–OH</td><td>SN1</td><td>Unimolecular nucleophilic substitution</td><td>173</td></tr>
+<tr data-type="Substitution"><td>(–)-2-bromooctane</td><td>NaOH</td><td>(+)-octan-2-ol</td><td>SN2</td><td>Inversion of configuration</td><td>179</td></tr>
+<tr data-type="Substitution"><td>2-bromobutane (optically active)</td><td>H₂O / hydrolysis (SN1)</td><td>(±)-butan-2-ol</td><td>SN1</td><td>Racemisation</td><td>179</td></tr>
+<tr data-type="Substitution"><td>(–)-2-methylbutan-1-ol</td><td>Conc. HCl, heat</td><td>Product with retained configuration (sign of rotation changes)</td><td>Substitution</td><td>Retention of configuration (NCERT example)</td><td>178</td></tr>
+<tr data-type="Substitution"><td>R–X</td><td>KCN</td><td>R–CN (main)</td><td>Substitution</td><td>Ambident nucleophile: C attack</td><td>171</td></tr>
+<tr data-type="Substitution"><td>R–X</td><td>AgCN</td><td>R–NC (main)</td><td>Substitution</td><td>Ambident nucleophile: N attack</td><td>171</td></tr>
+<tr data-type="Elimination"><td>2-bromopentane</td><td>Alcoholic KOH</td><td>Pent-2-ene (major, Zaitsev)</td><td>β-elimination</td><td>Dehydrohalogenation</td><td>180</td></tr>
+<tr data-type="Organometallic"><td>R–X</td><td>Mg, dry ether</td><td>RMgX</td><td>Organometallic formation</td><td>Grignard reagent</td><td>180</td></tr>
+<tr data-type="Organometallic"><td>RMgX</td><td>H₂O / ROH / RNH₂</td><td>R–H (hydrocarbon)</td><td>Protonolysis</td><td>Grignard reaction with proton source</td><td>181</td></tr>
+<tr data-type="Coupling / Wurtz"><td>2 R–X</td><td>Na, dry ether</td><td>R–R</td><td>Coupling</td><td>Wurtz reaction</td><td>181</td></tr>
+<tr data-type="Coupling / Wurtz"><td>R–X + Ar–X</td><td>Na, dry ether</td><td>Ar–R</td><td>Coupling</td><td>Wurtz–Fittig reaction</td><td>186</td></tr>
+<tr data-type="Coupling / Wurtz"><td>2 Ar–X</td><td>Na, dry ether</td><td>Ar–Ar (biphenyl)</td><td>Coupling</td><td>Fittig reaction</td><td>186</td></tr>
+<tr data-type="Substitution"><td>C₆H₅Cl</td><td>NaOH (aq), 623 K, 300 atm</td><td>C₆H₅OH</td><td>Nucleophilic substitution (addition–elimination)</td><td>Replacement by hydroxyl</td><td>182</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅Cl</td><td>HNO₃, conc. H₂SO₄</td><td>1-chloro-4-nitrobenzene (major) + 2-isomer (minor)</td><td>Electrophilic substitution</td><td>Nitration</td><td>184</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅Cl</td><td>Conc. H₂SO₄, heat</td><td>4-chlorobenzenesulfonic acid (major)</td><td>Electrophilic substitution</td><td>Sulphonation</td><td>184</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅Cl</td><td>CH₃Cl / anhyd. AlCl₃</td><td>1-chloro-4-methylbenzene (major)</td><td>Electrophilic substitution</td><td>Friedel–Crafts alkylation</td><td>185</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅Cl</td><td>CH₃COCl / anhyd. AlCl₃</td><td>4-chloroacetophenone (major)</td><td>Electrophilic substitution</td><td>Friedel–Crafts acylation</td><td>185</td></tr>
+<tr data-type="Electrophilic substitution"><td>C₆H₅Cl</td><td>Cl₂ / anhyd. FeCl₃</td><td>1,4-dichlorobenzene (major) + 1,2-isomer (minor)</td><td>Electrophilic substitution</td><td>Halogenation</td><td>184</td></tr>
+<tr data-type="Elimination"><td>1-bromo-1-methylcyclohexane etc. (Exercise 6.10)</td><td>NaOEt / EtOH</td><td>Alkenes (see Flags)</td><td>Elimination</td><td>Dehydrohalogenation</td><td>190</td></tr>
+</tbody></table></div>
+
+<h3>Intext and exercise conversions with worked routes</h3>
+<table>
+<thead><tr><th>Conversion</th><th>Route</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Ethanol → but-1-yne</td><td>Exercise 6.11 (i) only asks; route not worked in NCERT text</td><td>Exercise 6.11 (p.190)</td></tr>
+<tr><td>Chlorobenzene → p-nitrophenol</td><td>Exercise 6.19 (xv) only asks</td><td>Exercise 6.19 (p.190)</td></tr>
+<tr><td>Isopropyl alcohol → iodoform</td><td>Exercise 6.19 (xiv) only asks</td><td>Exercise 6.19 (p.191)</td></tr>
+<tr><td>Aniline → chlorobenzene</td><td>Exercise 6.19 (viii) only asks; diazotisation then CuCl (Sandmeyer)</td><td>Exercise 6.19 (p.191)</td></tr>
+<tr><td>Aniline → phenylisocyanide</td><td>Exercise 6.19 (xx) only asks; carbylamine-type reaction</td><td>Exercise 6.19 (p.191)</td></tr>
+</tbody></table>
+
+<h2 id="named">3. Named reactions (Unit 6)</h2>
+<details open><summary>Finkelstein reaction <span class="tag">p.165</span></summary>
+<p><strong>Equation:</strong> <span class="eq">R–Cl (or R–Br) + NaI → R–I + NaCl↓ (or NaBr↓)</span></p>
+<p><strong>Conditions:</strong> dry acetone. The insoluble NaCl/NaBr is precipitated, driving the reaction forward (NCERT: Le Chatelier's principle).</p>
+<p><strong>Product:</strong> alkyl iodide.</p></details>
+
+<details open><summary>Swarts reaction <span class="tag">p.165–166, 188</span></summary>
+<p><strong>Equation:</strong> <span class="eq">R–Cl (or R–Br) + AgF / Hg₂F₂ / CoF₂ / SbF₃ → R–F</span></p>
+<p><strong>Use (NCERT):</strong> Freon-12 (CCl₂F₂) is manufactured from CCl₄ by the Swarts reaction (p.188).</p></details>
+
+<details open><summary>Sandmeyer reaction (haloarene preparation) <span class="tag">p.166</span></summary>
+<p><strong>Equation:</strong> <span class="eq">ArN₂⁺Cl⁻ + CuCl → ArCl + N₂ ; ArN₂⁺Br⁻ + CuBr → ArBr + N₂</span></p>
+<p><strong>Conditions:</strong> diazotisation of the primary aromatic amine in cold aqueous mineral acid (NaNO₂ + acid), then the cuprous halide.</p>
+<p><strong>Iodine variant:</strong> ArN₂⁺Cl⁻ + KI → ArI + N₂ (no cuprous halide needed).</p>
+<p><span class="tag">Additional JEE</span> Unit 9 covers Sandmeyer in detail. Cross-reference: Unit 9 handbook, Section 3.</p></details>
+
+<details open><summary>Wurtz reaction <span class="tag">p.181</span></summary>
+<p><strong>Equation:</strong> <span class="eq">2 R–X + 2Na → R–R + 2NaX (dry ether)</span></p>
+<p><strong>Product:</strong> hydrocarbon with double the number of carbons of the halide.</p>
+<p><span class="tag">Additional JEE</span> Unsymmetrical coupling of two different alkyl halides gives a mixture, which is why the Wurtz reaction is poor for preparing unsymmetrical alkanes.</p></details>
+
+<details open><summary>Wurtz–Fittig reaction <span class="tag">p.186</span></summary>
+<p><strong>Equation:</strong> <span class="eq">R–X + Ar–X + 2Na → Ar–R + 2NaX (dry ether)</span></p>
+<p><strong>Product:</strong> alkylarene.</p></details>
+
+<details open><summary>Fittig reaction <span class="tag">p.186</span></summary>
+<p><strong>Equation:</strong> <span class="eq">2 Ar–X + 2Na → Ar–Ar + 2NaX (dry ether)</span></p>
+<p><strong>Product:</strong> biphenyl (diphenyl), from two aryl groups joined.</p></details>
+
+<details open><summary>Grignard reagent formation and reactions <span class="tag">p.180–181</span></summary>
+<p><strong>Equation:</strong> <span class="eq">R–X + Mg → R–Mg–X (dry ether)</span></p>
+<p><strong>Key concept (NCERT):</strong> the C–Mg bond is covalent but highly polar, and the Mg–X bond is essentially ionic.</p>
+<p><strong>Reaction with proton sources:</strong> RMgX + H–Y → R–H + Mg(X)Y. Water, alcohols and amines all protonate it. Dry conditions are therefore essential.</p>
+<p><strong>Example from NCERT (intext 6.9):</strong> R–Br + Mg (dry ether), then D₂O gives a deuterated alkane (CH₃CHDCH₃ in the figure). Check against the printed figure (Flags).</p></details>
+
+<details open><summary>Zaitsev (Saytzeff) rule <span class="tag">p.180</span></summary>
+<p><strong>Rule (NCERT quote, paraphrased):</strong> in dehydrohalogenation, the preferred alkene is the one with the greater number of alkyl groups on the doubly bonded carbons.</p>
+<p><strong>Example:</strong> 2-bromopentane gives pent-2-ene as the major product.</p></details>
+
+<details open><summary>SN2 and SN1 mechanisms <span class="tag">p.171–174</span></summary>
+<table>
+<thead><tr><th>Feature</th><th>SN2</th><th>SN1</th></tr></thead>
+<tbody>
+<tr><td>Kinetics</td><td>Second order: rate depends on [RX] and [Nu⁻]</td><td>First order: rate depends on [RX] only</td></tr>
+<tr><td>Steps</td><td>Single step, no intermediate; transition state with 5 groups on C</td><td>Two steps; slow step gives a carbocation</td></tr>
+<tr><td>Stereochemistry (optically active RX)</td><td>Inversion of configuration</td><td>Racemisation (planar sp² carbocation attacked from either face)</td></tr>
+<tr><td>Solvent</td><td>Not specified in extracted text</td><td>Polar protic (water, alcohol, acetic acid)</td></tr>
+<tr><td>Reactivity order</td><td>CH₃X &gt; 1° &gt; 2° &gt; 3°</td><td>3° &gt; 2° &gt; 1° (carbocation stability); allylic and benzylic also high</td></tr>
+<tr><td>Halogen order (same R)</td><td>R–I &gt; R–Br &gt; R–Cl &gt;&gt; R–F</td><td>R–I &gt; R–Br &gt; R–Cl &gt;&gt; R–F</td></tr>
+</tbody></table></details>
+
+<h2 id="classification">4. Reaction classification (Unit 6)</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Category</th><th>Reactions in Unit 6</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Substitution"><td>Nucleophilic substitution (SN1, SN2)</td><td>Hydrolysis, ethers, nitriles, isonitriles, nitrites, nitroalkanes, esters, amines, alkanes (Table 6.4); phenol from chlorobenzene (haloarene)</td><td>170–183</td></tr>
+<tr data-type="Elimination"><td>Elimination (β-elimination)</td><td>Dehydrohalogenation with alcoholic KOH; Zaitsev product</td><td>179–180</td></tr>
+<tr data-type="Organometallic"><td>Reaction with metals</td><td>Grignard reagent formation; Wurtz; Wurtz–Fittig; Fittig</td><td>180–181, 186</td></tr>
+<tr data-type="Electrophilic substitution"><td>Electrophilic substitution (haloarenes)</td><td>Halogenation, nitration, sulphonation, Friedel–Crafts alkylation and acylation</td><td>184–185</td></tr>
+<tr data-type="Addition"><td>Electrophilic addition</td><td>HX addition to alkenes; Br₂ addition (test)</td><td>165</td></tr>
+<tr data-type="Free radical"><td>Free radical substitution</td><td>Halogenation of alkanes</td><td>164–165</td></tr>
+<tr data-type="Halogen exchange"><td>Halogen exchange</td><td>Finkelstein; Swarts</td><td>165–166</td></tr>
+<tr data-type="Replacement of N₂⁺"><td>Replacement of diazonium group</td><td>Sandmeyer; KI; Replacement via Fluoroboric</td><td>166</td></tr>
+<tr data-type="Preparation"><td>Preparation from alcohols</td><td>HX, SOCl₂, PX₃, KI / H₃PO₄</td><td>164</td></tr>
+</tbody></table></div>
+
+<h2 id="compare">5. Reagent comparisons</h2>
+<details open><summary>Aqueous KOH vs alcoholic KOH <span class="tag">p.170, 179–180, 190</span></summary>
+<table>
+<thead><tr><th>Feature</th><th>Aqueous KOH / NaOH</th><th>Alcoholic KOH</th></tr></thead>
+<tbody>
+<tr><td>Main reaction</td><td>Substitution to alcohol (ROH)</td><td>Elimination to alkene</td></tr>
+<tr><td>Explanation</td><td>Exercise 6.20 (p.190) asks for this explanation. The reasoning is not written out in the extracted text; the textbook's general rule on substitution vs elimination (p.180) applies</td><td>Exercise 6.20 (p.190). Same explanation applies</td></tr>
+</tbody></table></details>
+
+<details open><summary>KCN vs AgCN <span class="tag">p.170–171</span></summary>
+<table>
+<thead><tr><th>Reagent</th><th>Main product</th><th>Explanation (NCERT Example 6.5)</th></tr></thead>
+<tbody>
+<tr><td>KCN</td><td>Alkyl cyanide (RCN)</td><td>KCN is predominantly ionic; attack via C, since C–C bond is more stable than C–N</td></tr>
+<tr><td>AgCN</td><td>Isocyanide (RNC)</td><td>AgCN is mainly covalent; N is free to donate its electron pair</td></tr>
+</tbody></table></details>
+
+<details open><summary>Ethers / nitrite: ambident nucleophile pairs <span class="tag">p.170</span></summary>
+<table>
+<thead><tr><th>Reagent</th><th>Attacking atom</th><th>Product</th></tr></thead>
+<tbody>
+<tr><td>KNO₂</td><td>O</td><td>Alkyl nitrite R–O–N=O</td></tr>
+<tr><td>AgNO₂</td><td>N</td><td>Nitroalkane R–NO₂</td></tr>
+</tbody></table></details>
+
+<details open><summary>Replacement reaction: SOCl₂ vs HCl (with ZnCl₂) vs PCl₅ <span class="tag">p.164</span></summary>
+<table>
+<thead><tr><th>Reagent</th><th>Notable feature</th></tr></thead>
+<tbody>
+<tr><td>SOCl₂</td><td>Preferred; gaseous by-products SO₂ and HCl leave the mixture, so product is pure</td></tr>
+<tr><td>HCl + ZnCl₂</td><td>Needed for 1° and 2° alcohols; 3° alcohols react with conc. HCl alone</td></tr>
+<tr><td>PCl₃ / PBr₃ / PI₃</td><td>PBr₃ and PI₃ generated in situ from red P with Br₂ or I₂</td></tr>
+</tbody></table></details>
+
+<details open><summary>Haloalkane vs haloarene reactivity: nucleophilic substitution <span class="tag">p.181–183</span></summary>
+<table>
+<thead><tr><th>Reason (NCERT)</th><th>Effect</th></tr></thead>
+<tbody>
+<tr><td>Resonance: lone pairs on X conjugated with ring; C–X has partial double bond</td><td>C–X harder to break</td></tr>
+<tr><td>sp² carbon in C–X is more electronegative (greater s character)</td><td>Shorter C–Cl bond (169 pm haloarene vs 177 pm haloalkane)</td></tr>
+<tr><td>Phenyl cation not stabilised by resonance</td><td>SN1 ruled out</td></tr>
+<tr><td>Electron-rich nucleophile repelled by electron-rich ring</td><td>Less favourable approach</td></tr>
+</tbody></table></details>
+
+<details open><summary>Effect of –NO₂ on haloarene reactivity <span class="tag">p.182–183</span></summary>
+<table>
+<thead><tr><th>Position of NO₂ relative to X</th><th>Effect on reactivity</th></tr></thead>
+<tbody>
+<tr><td>Ortho</td><td>Increases (carbanion stabilised by resonance)</td></tr>
+<tr><td>Para</td><td>Increases (carbanion stabilised by resonance)</td></tr>
+<tr><td>Meta</td><td>No effect (negative charge not on carbon bearing NO₂)</td></tr>
+</tbody></table></details>
+
+<h2 id="exceptions">6. Exceptions and special cases</h2>
+<ul>
+<li>Fluoroarenes are not prepared by direct electrophilic halogenation because fluorine is too reactive (p.166).</li>
+<li>Iodination is reversible; an oxidant (HNO₃ or HIO₄) is needed to remove HI (p.166).</li>
+<li>Alkyl fluorides are made by halogen exchange, not from alcohols (p.165).</li>
+<li>Phenols cannot be converted to aryl halides by the alcohol methods because the C–O bond has partial double bond character (p.164).</li>
+<li>H₂SO₄ cannot be used with KI for alcohol → alkyl iodide, because it oxidises HI to I₂ (p.192, intext answer 6.2).</li>
+<li>Free radical halogenation of alkanes gives low yields of any single product (p.164–165).</li>
+<li>Haloarenes undergo electrophilic substitution more slowly than benzene (halogen is deactivating by –I but o,p-directing by resonance) (p.184–185).</li>
+<li>Para-dihalobenzenes have higher melting points than ortho- and meta- isomers because of better crystal packing (p.168).</li>
+<li>Ambident nucleophiles (CN⁻, NO₂⁻) give different products depending on the atom that attacks (p.170–171).</li>
+<li>Stereochemical outcome depends on mechanism: SN2 inverts, SN1 racemises (p.179).</li>
+<li>Grignard reagents must not contact moisture; they are destroyed by any acidic H (p.180–181).</li>
+</ul>
+
+<h2 id="flags">7. Flags and open items</h2>
+<div class="note">
+<p><span class="flag">Flag 1</span> <strong>Example 6.4 (i):</strong> the rendered solution page (p.167) shows the product of styrene + HBr with Br placed on the second carbon. Check against the printed page, since Markovnikov addition would place Br on the benzylic carbon. This handbook does not state a product for (i).</p>
+<p><span class="flag">Flag 2</span> <strong>Intext 6.5 and exercise 6.19:</strong> the answers to these reaction schemes are drawn as figures and are not fully extractable. Only intext 6.2, 6.3, 6.4, 6.6, 6.7 and 6.8 answers are in the text. Check the printed page for 6.5 structures.</p>
+<p><span class="flag">Flag 3</span> <strong>Intext 6.9 (p.186):</strong> the answer structures for A–E, R and R′ are figure-only. The partial reading is given in Section 3 (Grignard). Verify before use.</p>
+<p><span class="flag">Flag 4</span> <strong>Exercises:</strong> the answer key for Unit 6 is not in the uploaded answer files (lech2an covers Units 7–9 only). Exercise answers in this handbook are therefore not given.</p>
+<p><span class="flag">Flag 5</span> <strong>Example 6.8 and Figure 6.4–6.7:</strong> chirality answers are figure-based. Not transcribed here.</p>
+<p><span class="flag">Flag 6</span> <strong>Dehydrohalogenation products (Exercise 6.10):</strong> product alkenes for each substrate are not given in the text answers; check the printed exercise.</p>
+</div>
+
+</main>
+<footer>Built from NCERT Chemistry Part II, Class XII, Unit 6 (2026-27 reprint). Verify final details against the printed textbook.</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q');
+  var t=document.getElementById('type');
+  function apply(){
+    var term=q.value.trim().toLowerCase();
+    var type=t.value;
+    document.querySelectorAll('table.filterable tbody tr').forEach(function(r){
+      var okText=!term||r.textContent.toLowerCase().indexOf(term)>-1;
+      var okType=!type||r.getAttribute('data-type')===type;
+      r.classList.toggle('hidden',!(okText&&okType));
+    });
+    document.querySelectorAll('details').forEach(function(d){
+      if(term){ d.open = d.textContent.toLowerCase().indexOf(term)>-1; }
+    });
+  }
+  q.addEventListener('input',apply);
+  t.addEventListener('change',apply);
+})();
+</script>
+</body>
+</html>

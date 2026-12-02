@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reaction and Reagent Handbook: Class XII Unit 10 Biomolecules</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1f;--muted:#6b6b72;--line:#dcd8cf;--accent:#8a2b6b;--card:#ffffff;--hl:#fff3b0;}
+@media (prefers-color-scheme: dark){
+ :root:not([data-theme="light"]){--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#17161a;--fg:#ece9e4;--muted:#a09ca6;--line:#3a3742;--accent:#e08fc4;--card:#211f26;--hl:#5a4a00;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);padding:12px 16px;z-index:5}
+h1{font-size:1.25rem;margin:0 0 8px}
+h2{font-size:1.15rem;color:var(--accent);margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+h3{font-size:1rem;margin:20px 0 6px}
+nav a{margin-right:12px;font-size:.9rem;color:var(--accent);text-decoration:none}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);min-width:0}
+input{flex:1 1 220px}
+main{max-width:1100px;margin:0 auto;padding:16px}
+.note{background:var(--card);border-left:4px solid var(--accent);padding:10px 14px;border-radius:6px;margin:12px 0;font-size:.92rem}
+.flag{background:var(--hl);padding:1px 5px;border-radius:4px;font-size:.8rem}
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:.9rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:600}
+.wrap{overflow-x:auto}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem;white-space:pre-wrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.hidden{display:none}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:10px;padding:0 6px;margin-left:4px;color:var(--muted)}
+footer{color:var(--muted);font-size:.8rem;padding:24px 16px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>Organic Reaction and Reagent Handbook: Class XII, Unit 10 Biomolecules</h1>
+  <nav><a href="../index.html">&larr; Home</a><a href="#reagents">Reagents</a><a href="#reactions">Reaction table</a><a href="#named">Named topics</a><a href="#compare">Comparisons</a><a href="#exceptions">Exceptions</a><a href="#flags">Flags</a></nav>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search reagent, reaction, topic or page (e.g. Fehling, sucrose, DNA, p.296)">
+    <select id="type">
+      <option value="">All reaction types</option>
+      <option>Hydrolysis</option><option>Oxidation</option><option>Reduction</option><option>Addition</option><option>Test</option><option>Enzymatic</option><option>Condensation</option><option>Denaturation</option><option>Other</option>
+    </select>
+  </div>
+</header>
+<main>
+
+<div class="note">
+<strong>Source and scope.</strong> NCERT Chemistry Part II, Class XII, Unit 10 (pp. 281–302, printed page numbers). Unit 10 has few reactions; most content is structure and classification. Answers to the Unit 10 intext questions and exercises are <strong>not</strong> in the uploaded answer key (lech2an covers Units 7–9 only), so answers marked "derived" come from the NCERT text. Structural figures (Haworth, Fig. 10.1–10.7) were not transcribed. Items tagged <span class="flag">Additional JEE</span> are not in NCERT. Items tagged <span class="flag">Flag</span> need checking against the printed book.
+</div>
+
+<h2 id="reagents">1. Reagent database</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reagent</th><th>Reaction type</th><th>Use cases (where used)</th><th>Transformation and products</th><th>Conditions</th><th>Special observations</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Hydrolysis"><td>Dilute HCl or H₂SO₄ in alcoholic solution</td><td>Acid hydrolysis of disaccharide</td><td>Preparing glucose and fructose from sucrose</td><td>C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ (glucose) + C₆H₁₂O₆ (fructose)</td><td>Alcoholic solution, boiled with dilute acid</td><td>Products formed in equal amounts (p.283)</td><td>283</td></tr>
+<tr data-type="Hydrolysis"><td>Dilute H₂SO₄ at 393 K, 2–3 atm</td><td>Acid hydrolysis of polysaccharide</td><td>Commercial glucose from starch (or cellulose)</td><td>(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆</td><td>393 K under pressure (2–3 atm)</td><td>Starch is the commercial source (p.283)</td><td>283</td></tr>
+<tr data-type="Reduction"><td>HI (prolonged heating)</td><td>Structure determination reagent</td><td>Showing six carbons are in a straight chain (glucose gives n-hexane)</td><td>Glucose → n-hexane</td><td>Prolonged heating with HI</td><td>Historical evidence for the open chain (p.283)</td><td>283</td></tr>
+<tr data-type="Addition"><td>Hydroxylamine (NH₂OH)</td><td>Oxime formation (carbonyl test)</td><td>Confirming C=O in glucose</td><td>Glucose → glucose oxime</td><td>As stated</td><td>Pentaacetate of glucose does not react (cyclic form evidence, p.285)</td><td>283, 285</td></tr>
+<tr data-type="Addition"><td>HCN</td><td>Cyanohydrin formation</td><td>Confirming C=O in glucose</td><td>Glucose → cyanohydrin</td><td>As stated</td><td>Same evidence as hydroxylamine (p.283)</td><td>283</td></tr>
+<tr data-type="Oxidation"><td>Bromine water (Br₂ / H₂O)</td><td>Mild oxidation of aldehyde</td><td>Showing the C=O is an aldehyde group</td><td>Glucose → gluconic acid (CHO → COOH)</td><td>Mild oxidation</td><td>Gluconic acid is a six-carbon carboxylic acid (p.283)</td><td>283–284</td></tr>
+<tr data-type="Oxidation"><td>Conc. HNO₃</td><td>Strong oxidation</td><td>Showing a primary alcohol (–CH₂OH) is present in glucose</td><td>Glucose and gluconic acid → saccharic acid (dicarboxylic acid)</td><td>As stated</td><td>Saccharic acid is dicarboxylic (p.284)</td><td>284</td></tr>
+<tr data-type="Other"><td>Acetic anhydride (CH₃CO)₂O</td><td>Acetylation</td><td>Showing five –OH groups are present</td><td>Glucose → glucose pentaacetate</td><td>As stated</td><td>Five –OH groups on different carbons (p.283)</td><td>283</td></tr>
+<tr data-type="Test"><td>Fehling's reagent / Tollens' reagent</td><td>Reducing sugar test</td><td>Identifying reducing sugars (all monosaccharides; maltose and lactose)</td><td>Reducing sugar reduces the reagent</td><td>As stated</td><td>Sucrose (non-reducing) does not reduce; all monosaccharides reduce (p.289)</td><td>281, 289</td></tr>
+<tr data-type="Test"><td>Schiff's reagent (test for free –CHO)</td><td>Aldehyde test (negative for glucose)</td><td>Evidence for cyclic structure of glucose</td><td>Glucose does not give Schiff's test</td><td>As stated</td><td>Open chain structure cannot explain this (p.285)</td><td>285</td></tr>
+<tr data-type="Test"><td>NaHSO₃ (sodium hydrogensulphite)</td><td>Bisulphite addition test</td><td>Evidence for cyclic structure of glucose</td><td>Glucose does not form the addition product</td><td>As stated</td><td>Open chain structure cannot explain this (p.285)</td><td>285</td></tr>
+<tr data-type="Enzymatic"><td>Maltase (enzyme)</td><td>Enzymatic hydrolysis</td><td>Hydrolysis of maltose in the body</td><td>C₁₂H₂₂O₁₁ (maltose) → 2 C₆H₁₂O₆ (glucose)</td><td>Mild conditions in the body</td><td>Enzymes are specific (p.295)</td><td>295</td></tr>
+<tr data-type="Enzymatic"><td>Sucrase (enzyme; named in NCERT)</td><td>Enzymatic hydrolysis</td><td>Hydrolysis of sucrose</td><td>Sucrose → glucose + fructose</td><td>Mild conditions</td><td>Activation energy: 2.15 kJ mol⁻¹ with enzyme vs 6.22 kJ mol⁻¹ with acid (p.295)</td><td>295</td></tr>
+<tr data-type="Enzymatic"><td>Enzymes in general (biocatalysts, mostly globular proteins)</td><td>Biocatalysis</td><td>Speeding up reactions in biosystems</td><td>Lower activation energy</td><td>Mild conditions in the body</td><td>Named after substrate (–ase suffix); very specific (p.295)</td><td>295</td></tr>
+<tr data-type="Hydrolysis"><td>Complete hydrolysis of DNA or RNA</td><td>Hydrolysis of nucleic acid</td><td>Identifying composition of nucleic acids</td><td>Gives pentose sugar, phosphoric acid and nitrogen bases</td><td>Complete hydrolysis</td><td>DNA sugar is β-D-2-deoxyribose; RNA sugar is β-D-ribose (p.297)</td><td>297</td></tr>
+<tr data-type="Hydrolysis"><td>Hydrolysis of disaccharide (lactose)</td><td>Hydrolysis</td><td>Lactose → glucose + galactose (derived from text structure)</td><td>β-D-galactose + β-D-glucose</td><td>Dilute acid or enzyme</td><td>Lactose is a reducing sugar (p.288)</td><td>288</td></tr>
+<tr data-type="Hydrolysis"><td>Dilute acid or enzyme (polysaccharide hydrolysis)</td><td>Hydrolysis of starch, glycogen</td><td>Breaking storage polysaccharides into glucose</td><td>Starch / glycogen → glucose</td><td>Enzymes in body break glycogen to glucose (p.289)</td><td>Glycogen is more branched than amylopectin (p.289)</td><td>288–289</td></tr>
+<tr data-type="Condensation"><td>Amino acid + amino acid (C–N formation, loss of H₂O)</td><td>Peptide bond formation</td><td>Making dipeptides and polypeptides (e.g., glycylalanine)</td><td>–COOH of one + –NH₂ of other → –CO–NH– + H₂O</td><td>Combination of two amino acids</td><td>Dipeptide, tripeptide, and so on; polypeptide over 10 units; protein over 100 units / 10,000 u (p.292)</td><td>292</td></tr>
+<tr data-type="Other"><td>Acid (H⁺) or base (OH⁻) on amino acid</td><td>Amphoteric behaviour</td><td>Amino acids react with both acids and bases (zwitterion)</td><td>H₃N⁺–CHR–COO⁻ (zwitterion)</td><td>Aqueous solution</td><td>Except glycine, all natural α-amino acids are optically active (p.291)</td><td>291</td></tr>
+<tr data-type="Denaturation"><td>Heat or change of pH (physical / chemical change)</td><td>Denaturation of protein</td><td>Coagulating egg white on boiling; curdling of milk (lactic acid from bacteria)</td><td>Native protein → denatured protein (secondary and tertiary structures destroyed; primary intact)</td><td>Change in temperature or pH</td><td>Biological activity lost (p.294–295)</td><td>294–295</td></tr>
+<tr data-type="Other"><td>Iodide (sodium iodide added to common salt)</td><td>Nutritional supplementation</td><td>Preventing hypothyroidism and goitre (iodised salt)</td><td>Thyroxine synthesis (iodinated tyrosine derivative)</td><td>Dietary iodine</td><td>Low iodine causes thyroid enlargement (p.300)</td><td>300</td></tr>
+</tbody></table></div>
+
+<h2 id="reactions">2. Chapterwise reaction table</h2>
+<div class="wrap"><table class="filterable">
+<thead><tr><th>Reactant</th><th>Reagent / conditions</th><th>Product</th><th>Reaction type</th><th>Named topic</th><th>Page</th></tr></thead>
+<tbody>
+<tr data-type="Hydrolysis"><td>Sucrose (C₁₂H₂₂O₁₁)</td><td>H₂O, dilute HCl or H₂SO₄ (alcoholic)</td><td>Glucose + fructose</td><td>Hydrolysis</td><td>Invert sugar (rotation changes from + to –)</td><td>283, 287</td></tr>
+<tr data-type="Hydrolysis"><td>Starch (C₆H₁₀O₅)ₙ</td><td>H₂O, dilute H₂SO₄, 393 K, 2–3 atm</td><td>nC₆H₁₂O₆ (glucose)</td><td>Hydrolysis</td><td>Commercial glucose</td><td>283</td></tr>
+<tr data-type="Enzymatic"><td>Maltose</td><td>Maltase</td><td>2 glucose</td><td>Enzymatic hydrolysis</td><td>Maltase</td><td>295</td></tr>
+<tr data-type="Hydrolysis"><td>Lactose</td><td>H₂O (hydrolysis)</td><td>β-D-galactose + β-D-glucose</td><td>Hydrolysis</td><td>Disaccharide hydrolysis</td><td>288</td></tr>
+<tr data-type="Reduction"><td>Glucose</td><td>HI, prolonged heating</td><td>n-Hexane</td><td>Reduction</td><td>Straight chain proof</td><td>283</td></tr>
+<tr data-type="Addition"><td>Glucose</td><td>NH₂OH</td><td>Oxime</td><td>Addition–elimination</td><td>Carbonyl test</td><td>283</td></tr>
+<tr data-type="Addition"><td>Glucose</td><td>HCN</td><td>Cyanohydrin</td><td>Addition</td><td>Carbonyl test</td><td>283</td></tr>
+<tr data-type="Oxidation"><td>Glucose</td><td>Br₂ water</td><td>Gluconic acid</td><td>Oxidation (CHO → COOH)</td><td>Aldehyde group test</td><td>284</td></tr>
+<tr data-type="Oxidation"><td>Glucose / gluconic acid</td><td>Conc. HNO₃</td><td>Saccharic acid</td><td>Oxidation</td><td>Primary –OH test</td><td>284</td></tr>
+<tr data-type="Other"><td>Glucose</td><td>(CH₃CO)₂O</td><td>Glucose pentaacetate</td><td>Acetylation</td><td>Five –OH groups</td><td>283</td></tr>
+<tr data-type="Test"><td>Monosaccharide / maltose / lactose</td><td>Fehling's or Tollens' reagent</td><td>Reduced product (reaction positive)</td><td>Reducing sugar test</td><td>Reducing sugar</td><td>289</td></tr>
+<tr data-type="Condensation"><td>Glycine + alanine</td><td>Peptide bond formation (–H₂O)</td><td>Glycylalanine (dipeptide)</td><td>Condensation</td><td>Peptide linkage</td><td>292</td></tr>
+<tr data-type="Hydrolysis"><td>DNA or RNA</td><td>Complete hydrolysis</td><td>Pentose sugar + phosphoric acid + bases</td><td>Hydrolysis</td><td>Nucleic acid composition</td><td>297</td></tr>
+<tr data-type="Denaturation"><td>Native protein</td><td>Heat or change of pH</td><td>Denatured protein</td><td>Denaturation</td><td>Loss of 2° and 3° structure</td><td>294</td></tr>
+</tbody></table></div>
+
+<h3>Intext conversions and worked points</h3>
+<table>
+<thead><tr><th>Question</th><th>Answer (from NCERT text unless stated)</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>10.1 Why are glucose and sucrose soluble in water while cyclohexane and benzene are insoluble?</td><td>Derived: glucose and sucrose have many –OH groups that form hydrogen bonds with water. Cyclohexane and benzene have no such groups. NCERT does not state this as an answer</td><td>Intext 10.1 (p.290) — <span class="flag">Flag</span></td></tr>
+<tr><td>10.2 Products of lactose hydrolysis?</td><td>β-D-galactose and β-D-glucose (NCERT describes lactose as composed of these two units)</td><td>Intext 10.2 (p.288)</td></tr>
+<tr><td>10.3 Why is there no aldehyde group in glucose pentaacetate?</td><td>Glucose exists mainly as a cyclic hemiacetal in which the C1 aldehyde is used in ring formation, so free –CHO is absent (NCERT, p.285)</td><td>Intext 10.3 (p.285)</td></tr>
+<tr><td>10.4 Why are amino acids higher melting and more water soluble than corresponding halo acids?</td><td>Derived from NCERT: amino acids exist as zwitterions (dipolar ions) with both positive and negative charges, behaving like salts</td><td>Intext 10.4 (p.291). <span class="flag">Flag</span> NCERT answer not stated in text</td></tr>
+<tr><td>10.5 Where does the water in the egg go after boiling?</td><td>Not answered in NCERT text. Flag</td><td>Intext 10.5 (p.294) — <span class="flag">Flag</span></td></tr>
+<tr><td>10.6 Why can vitamin C not be stored in the body?</td><td>Water-soluble vitamins are readily excreted in urine and cannot be stored (except B₁₂)</td><td>Intext 10.6 (p.296)</td></tr>
+<tr><td>10.7 Products of hydrolysis of a thymine-containing nucleotide from DNA?</td><td>Derived from NCERT: complete hydrolysis yields a pentose (2-deoxyribose for DNA), phosphoric acid, and base (thymine)</td><td>Intext 10.7 (p.297–298)</td></tr>
+<tr><td>10.8 What does lack of quantitative relation among bases on RNA hydrolysis suggest?</td><td>Derived: RNA is single-stranded, so base pairing (A–T/U, G–C) does not force equal base quantities</td><td>Intext 10.8 (p.299)</td></tr>
+</tbody></table>
+
+<h2 id="named">3. Named topics (Unit 10)</h2>
+<details open><summary>Glycosidic linkage <span class="tag">p.287</span></summary>
+<p><strong>Definition (NCERT):</strong> linkage between two monosaccharide units through an oxygen atom, formed with loss of one water molecule.</p>
+<p><strong>Sucrose:</strong> C₁ of α-D-glucose joined to C₂ of β-D-fructose. Both reducing groups are involved, so sucrose is non-reducing.</p>
+<p><strong>Maltose:</strong> two α-D-glucose units, C₁ to C₄. Reducing.</p>
+<p><strong>Lactose:</strong> β-D-galactose C₁ to β-D-glucose C₄. Reducing.</p></details>
+
+<details open><summary>Invert sugar <span class="tag">p.287</span></summary>
+<p>Sucrose is dextrorotatory (+). Hydrolysis gives glucose (+52.5°) and fructose (–92.4°). The mixture is laevorotatory (–), so the rotation changes sign and the product is called invert sugar.</p></details>
+
+<details open><summary>Cyclic structure: pyranose and furanose <span class="tag">p.285–286</span></summary>
+<p>Glucose forms a six-membered ring (pyranose, –OH at C5 involved). Fructose forms a five-membered ring (furanose, –OH at C5 to the C2 ketone). Anomers differ in configuration at C1 (anomeric carbon) for glucose (α- and β-forms).</p></details>
+
+<details open><summary>D and L notation (Fischer) <span class="tag">p.284–285</span></summary>
+<p>D and L refer to configuration relative to D(+) and L(–) glyceraldehyde, based on the lowest asymmetric carbon. D and L have no link with the sign of rotation (+/–) or with lowercase d and l (NCERT).</p></details>
+
+<details open><summary>Peptide bond and protein structure levels <span class="tag">p.292–294</span></summary>
+<table>
+<thead><tr><th>Level</th><th>Description (NCERT)</th><th>Stabilised by</th></tr></thead>
+<tbody>
+<tr><td>Primary</td><td>Sequence of amino acids; change in sequence gives a different protein</td><td>Peptide (covalent) bonds</td></tr>
+<tr><td>Secondary</td><td>α-helix (right-handed screw) or β-pleated sheet (chains side by side)</td><td>Hydrogen bonds between –NH– and C=O of the backbone</td></tr>
+<tr><td>Tertiary</td><td>Overall folding of the chain; fibrous or globular</td><td>H-bonds, disulphide links, van der Waals, electrostatic</td></tr>
+<tr><td>Quaternary</td><td>Arrangement of two or more polypeptide sub-units</td><td>As for tertiary</td></tr>
+</tbody></table></details>
+
+<details open><summary>DNA double helix (Watson and Crick) <span class="tag">p.297–299</span></summary>
+<p><strong>Structure:</strong> two strands wound about each other, held by hydrogen bonds between base pairs. Adenine pairs with thymine; cytosine pairs with guanine. The strands are complementary.</p>
+<p><strong>Backbone:</strong> alternating sugar and phosphate; nucleotides joined by phosphodiester linkage between C5′ and C3′ of the pentose.</p></details>
+
+<h2 id="compare">4. Comparisons</h2>
+<details open><summary>DNA vs RNA (NCERT summary and section 10.5) <span class="tag">p.297–299, 302</span></summary>
+<table>
+<thead><tr><th>Feature</th><th>DNA</th><th>RNA</th></tr></thead>
+<tbody>
+<tr><td>Sugar</td><td>β-D-2-deoxyribose</td><td>β-D-ribose</td></tr>
+<tr><td>Bases</td><td>A, G, C, T</td><td>A, G, C, U</td></tr>
+<tr><td>Strands</td><td>Double helix</td><td>Single strand (may fold back)</td></tr>
+<tr><td>Types</td><td>One type</td><td>mRNA, rRNA, tRNA</td></tr>
+<tr><td>Role</td><td>Chemical basis of heredity; coded message for proteins</td><td>Carries out protein synthesis</td></tr>
+</tbody></table></details>
+
+<details open><summary>Starch, amylose, amylopectin, cellulose, glycogen <span class="tag">p.288–289</span></summary>
+<table>
+<thead><tr><th>Polysaccharide</th><th>Monomer</th><th>Linkage</th><th>Structure / notes</th></tr></thead>
+<tbody>
+<tr><td>Amylose (15–20% of starch)</td><td>α-D-glucose</td><td>C₁–C₄</td><td>Long unbranched chain, 200–1000 units; water soluble</td></tr>
+<tr><td>Amylopectin (80–85% of starch)</td><td>α-D-glucose</td><td>C₁–C₄ and branch C₁–C₆</td><td>Branched; insoluble in water</td></tr>
+<tr><td>Cellulose</td><td>β-D-glucose</td><td>C₁–C₄</td><td>Straight chain; plant cell wall</td></tr>
+<tr><td>Glycogen</td><td>α-D-glucose</td><td>C₁–C₄ and C₁–C₆</td><td>Animal starch; more highly branched than amylopectin</td></tr>
+</tbody></table></details>
+
+<details open><summary>Fibrous vs globular proteins <span class="tag">p.293</span></summary>
+<table>
+<thead><tr><th>Feature</th><th>Fibrous</th><th>Globular</th></tr></thead>
+<tbody>
+<tr><td>Shape</td><td>Parallel chains; fibre-like</td><td>Coiled into spherical shape</td></tr>
+<tr><td>Solubility</td><td>Insoluble in water</td><td>Usually soluble in water</td></tr>
+<tr><td>Examples</td><td>Keratin (hair, wool, silk); myosin (muscle)</td><td>Insulin; albumins</td></tr>
+</tbody></table></details>
+
+<details open><summary>Essential amino acids (asterisked in Table 10.2) <span class="tag">p.290–291</span></summary>
+<table>
+<thead><tr><th>Essential amino acid</th><th>Three-letter</th><th>One-letter</th></tr></thead>
+<tbody>
+<tr><td>Valine</td><td>Val</td><td>V</td></tr>
+<tr><td>Leucine</td><td>Leu</td><td>L</td></tr>
+<tr><td>Isoleucine</td><td>Ile</td><td>I</td></tr>
+<tr><td>Arginine</td><td>Arg</td><td>R</td></tr>
+<tr><td>Lysine</td><td>Lys</td><td>K</td></tr>
+<tr><td>Threonine</td><td>Thr</td><td>T</td></tr>
+<tr><td>Methionine</td><td>Met</td><td>M</td></tr>
+<tr><td>Phenylalanine</td><td>Phe</td><td>F</td></tr>
+<tr><td>Tryptophan</td><td>Trp</td><td>W</td></tr>
+<tr><td>Histidine</td><td>His</td><td>H</td></tr>
+</tbody></table>
+<p>Ten essential amino acids, matching NCERT's Summary (p.301).</p></details>
+
+<details open><summary>Vitamins: sources and deficiency diseases (Table 10.3) <span class="tag">p.296–297</span></summary>
+<table>
+<thead><tr><th>Vitamin</th><th>Solubility</th><th>Sources</th><th>Deficiency disease</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>Fat soluble</td><td>Fish liver oil, carrots, butter, milk</td><td>Xerophthalmia; night blindness</td></tr>
+<tr><td>B₁ (thiamine)</td><td>Water soluble</td><td>Yeast, milk, green vegetables, cereals</td><td>Beri beri</td></tr>
+<tr><td>B₂ (riboflavin)</td><td>Water soluble</td><td>Milk, egg white, liver, kidney</td><td>Cheilosis; digestive disorders</td></tr>
+<tr><td>B₆ (pyridoxine)</td><td>Water soluble</td><td>Yeast, milk, egg yolk, cereals, grams</td><td>Convulsions</td></tr>
+<tr><td>B₁₂</td><td>Water soluble (can be stored)</td><td>Meat, fish, egg, curd</td><td>Pernicious anaemia</td></tr>
+<tr><td>C (ascorbic acid)</td><td>Water soluble</td><td>Citrus fruits, amla, green leafy vegetables</td><td>Scurvy</td></tr>
+<tr><td>D</td><td>Fat soluble</td><td>Sunlight, fish, egg yolk</td><td>Rickets; osteomalacia</td></tr>
+<tr><td>E</td><td>Fat soluble</td><td>Vegetable oils (wheat germ, sunflower)</td><td>Increased RBC fragility; muscular weakness</td></tr>
+<tr><td>K</td><td>Fat soluble</td><td>Green leafy vegetables</td><td>Increased blood clotting time</td></tr>
+</tbody></table>
+<p>Fat soluble vitamins (A, D, E, K) are stored in liver and adipose tissue. Water soluble vitamins must be supplied regularly in the diet (NCERT p.296).</p></details>
+
+<details open><summary>Monosaccharide classification (Table 10.1) <span class="tag">p.282</span></summary>
+<table>
+<thead><tr><th>Carbon atoms</th><th>General term</th><th>Aldehyde form</th><th>Ketone form</th></tr></thead>
+<tbody>
+<tr><td>3</td><td>Triose</td><td>Aldotriose</td><td>Ketotriose</td></tr>
+<tr><td>4</td><td>Tetrose</td><td>Aldotetrose</td><td>Ketotetrose</td></tr>
+<tr><td>5</td><td>Pentose</td><td>Aldopentose</td><td>Ketopentose</td></tr>
+<tr><td>6</td><td>Hexose</td><td>Aldohexose (glucose)</td><td>Ketohexose (fructose)</td></tr>
+<tr><td>7</td><td>Heptose</td><td>Aldoheptose</td><td>Ketoheptose</td></tr>
+</tbody></table></details>
+
+<h2 id="exceptions">5. Exceptions and special cases</h2>
+<ul>
+<li>Not every compound fitting C<sub>x</sub>(H₂O)<sub>y</sub> is a carbohydrate (acetic acid fits, C₂(H₂O)₂). Rhamnose, C₆H₁₂O₅, is a carbohydrate but does not fit (p.281).</li>
+<li>Glucose gives no Schiff's test and no NaHSO₃ addition product, and its pentaacetate has no free CHO, so the open chain form cannot explain these (p.285).</li>
+<li>Sucrose is non-reducing because both reducing groups take part in the glycosidic bond (p.287).</li>
+<li>Except glycine, all natural α-amino acids are optically active (p.291).</li>
+<li>Vitamin B₁₂ is the one water-soluble vitamin that can be stored (p.296).</li>
+<li>During denaturation the primary structure remains intact (p.295).</li>
+<li>Insulin has 51 amino acids and is called a protein although it has fewer than 100 units (p.292).</li>
+</ul>
+
+<h2 id="flags">6. Flags and open items</h2>
+<div class="note">
+<p><span class="flag">Flag 1</span> <strong>Answer key:</strong> the uploaded answer file (lech2an) covers Units 7–9 only. Unit 10 intext and exercise answers are not in the key. Answers in this handbook are taken from the NCERT text and marked "derived" where they require inference.</p>
+<p><span class="flag">Flag 2</span> <strong>Intext 10.5 (egg water):</strong> the NCERT text does not answer this. No answer is given.</p>
+<p><span class="flag">Flag 3</span> <strong>Structural figures:</strong> Haworth structures of glucose and fructose (p.285–286), the α-helix and β-pleated sheet figures (p.293), Fig. 10.3–10.7 (protein and DNA structures) and nucleoside / nucleotide structures (Fig. 10.5–10.6) were not transcribed. Check the printed book for these.</p>
+<p><span class="flag">Flag 4</span> <strong>Exercises 10.1–10.25:</strong> the answers are in the NCERT text and are not in the key. Exercise 10.9 (reactions of D-glucose with HI, bromine water and HNO₃) corresponds to the reagents listed in Section 1 (HI → n-hexane, Br₂ water → gluconic acid, HNO₃ → saccharic acid).</p>
+<p><span class="flag">Flag 5</span> <strong>Enzyme name for sucrose:</strong> NCERT names the enzyme "sucrase" (p.295). The Unit 7 text calls the yeast enzyme "invertase" in fermentation. Both names appear in NCERT; they refer to different biological contexts.</p>
+</div>
+
+</main>
+<footer>Built from NCERT Chemistry Part II, Class XII, Unit 10 (2026-27 reprint). Verify final details against the printed textbook.</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q');
+  var t=document.getElementById('type');
+  function apply(){
+    var term=q.value.trim().toLowerCase();
+    var type=t.value;
+    document.querySelectorAll('table.filterable tbody tr').forEach(function(r){
+      var okText=!term||r.textContent.toLowerCase().indexOf(term)>-1;
+      var okType=!type||r.getAttribute('data-type')===type;
+      r.classList.toggle('hidden',!(okText&&okType));
+    });
+    document.querySelectorAll('details').forEach(function(d){
+      if(term){ d.open = d.textContent.toLowerCase().indexOf(term)>-1; }
+    });
+  }
+  q.addEventListener('input',apply);
+  t.addEventListener('change',apply);
+})();
+</script>
+</body>
+</html>
